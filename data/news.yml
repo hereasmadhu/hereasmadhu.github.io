@@ -1,0 +1,14 @@
+# ---------------------------------------------------------------------------
+# Homepage "News" items. Newest first (lower order = higher on the page).
+# Copy a block to add one, then re-render.
+# ---------------------------------------------------------------------------
+- when: "Dec 2026"
+  text: "Paper on computer vision-enabled trail condition screening accepted to the ITS America Conference & Expo 2027 (Salt Lake City, Apr. 12–15, 2027)."
+  order: 1
+- when: "2026"
+  text: "UDOT Data Bike final report published as UDOT Technical Report UT-26.02."
+  link: "https://rosap.ntl.bts.gov/view/dot/89921"
+  order: 2
+- when: "2026"
+  text: "Pedestrian-environment quality layer paper submitted to Transportation Research Part A (under review)."
+  order: 3

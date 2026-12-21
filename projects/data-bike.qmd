@@ -1,22 +1,28 @@
 ---
-title: "The Data Bike: Trail Accessibility"
-subtitle: "Multimodal Sensing for Active Transportation Monitoring"
-categories: [IoT, Sensors, Computer Vision]
-image: ../assets/bike.jpg
+title: "UDOT Data Bike: Trail Accessibility"
+subtitle: "Low-Cost Multimodal Sensing & YOLOv8 Defect Mapping (Report UT-26.02)"
+order: 2
+categories: [UDOT, Computer Vision, YOLOv8, Multimodal Sensors, Streamlit]
+description: "UDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails."
 ---
+
+::: {.callout-note}
+## UDOT Technical Report, ITS America 2027 Paper & Live Demo
+* **Report:** *Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data for an Inclusive Active Transportation Network* ([UDOT Tech. Rep. UT-26.02 on ROSA P](https://rosap.ntl.bts.gov/view/dot/89921))
+* **Conference Paper (Accepted):** *Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment*, **ITS America Conference & Expo 2027**, Salt Lake City (Apr. 12–15, 2027). With Transpo Group co-authors M. Jensen and B. Azin.
+* **Code & Live App:** [GitHub Repository](https://github.com/hereasmadhu/data_bike) · [Interactive Streamlit Dashboard](https://databike-dashboard-demo.streamlit.app/)
+:::
 
 ## Overview
 
-As a **Graduate Research Assistant at the University of Utah**, I helped develop a low-cost "Data Bike" to assess trail conditions for users with limited mobility. The system produces actionable recommendations for maintenance, ensuring trails meet accessibility standards for all users.
+Funded by the **Utah Department of Transportation (UDOT)**, this project built a scalable, ~\$2,500 "Data Bike" platform to replace subjective manual trail audits with automated, georeferenced condition screening across **34 miles** of diverse Utah trails (9 Line, 3600 S SUP, Jordan River Parkway, D&RGW Rail Trail, and Porter Rockwell Trail).
 
-## The System
+## Sensor-to-Dashboard Pipeline
 
-The bike is instrumented with GPS, cameras, and accelerometers. My specific role involved:
+![](../assets/diagrams/data-bike-pipeline.svg){.svg-pipeline fig-alt="Data Bike pipeline: capture, jerk trigger, YOLOv8 detection, GIS dashboard"}
 
-* **Data Processing:** Creating workflows to fuse sensor data with video feeds.
-* **Computer Vision:** Applying AI techniques to detect surface roughness, clear zones, and gradient changes.
+## Key Outcomes & Metrics
 
-::: {.callout-note}
-## Outcomes
-The system successfully identifies hazards and roughness, providing an automated method for ensuring trails remain accessible to users with disabilities.
-:::
+* **Dataset & Cross-Domain Transfer:** Curated **4,971 local trail annotations** across 10 defect/context classes (potholes, longitudinal/transverse/alligator cracks, misalignments, vegetation, poles, debris, tactile paving, rail crossings) and pretrained on the public **RDD2022** road-damage dataset (two-stage transfer learning: RDD2022 pretraining, then trail-specific fine-tuning with a frozen backbone).
+* **Model Performance:** Achieved **0.621 mAP@0.5** and **0.345 mAP@0.5:0.95** on the held-out test set, running at **30–40 FPS** (22–29 ms/frame) on a single RTX 4060 Laptop GPU.
+* **Actionable DOT Delivery:** Delivered a 3-year phased statewide deployment roadmap for UDOT UPLAN integration alongside a public Streamlit dashboard for pre/post-maintenance verification.

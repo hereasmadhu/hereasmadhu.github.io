@@ -1,39 +1,26 @@
 ---
-title: "AI-Driven Walkability Assessment"
-subtitle: "Using Deep Learning to Quantify Urban Streetscape Quality"
-categories: [Deep Learning, Python, Urban Planning]
-image: ../assets/walkability.jpg
+title: "AI-Driven Walkability & Transit Accessibility"
+subtitle: "Ordinal Deep Learning & Bayesian Spatial Smoothing (TR Part A Under Review)"
+order: 3
+categories: [Deep Learning, Bayesian Smoothing, Street View Imagery, Transit Planning]
+description: "Scored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds."
 ---
 
-::: {.callout-tip icon=false}
-## Project Snapshot
-**Role:** AI Developer & Researcher
-**Client:** Wall Consultant Group
-**Outcome:** Automated street scoring pipeline
+::: {.callout-note}
+## Publication Status: Under Review (*Transportation Research Part A*)
+*Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning* — Developed with **Wall Consultant Group** and supported by a **USDOT SBIR** grant.
 :::
 
 ## Overview
 
-Assessing the "walkability" of a street usually requires expensive manual audits. In this project, I developed a scalable pipeline to automate this process using street-level imagery.
+Conventional walkability and transit-accessibility metrics measure network distance while ignoring the visual quality of the walking environment. This project builds a **corridor-level pedestrian-environment quality layer** across **169,408 street-view images** spanning **255 routes** in Salt Lake County, translating frame-level imagery into spatially coherent quality profiles (*Poor, Average, Good, Excellent*).
 
-## Methodology
+## Ordinal & Bayesian Spatial Pipeline
 
-We identified key urban design elements that influence pedestrian comfort and prepared deep learning models to process thousands of images and assign quality scores.
+![](../assets/diagrams/complete-streets-pipeline.svg){.svg-pipeline fig-alt="Walkability pipeline: street-view corpus, ordinal EfficientNet, Bayesian GMRF smoothing, planning layers"}
 
-1.  **Data Collection:** Systematically collected street-level imagery across the network.
-2.  **Model Architecture:** Utilized Computer Vision models to classify design elements (e.g., enclosure, greenery).
-3.  **Scoring:** Developed a methodology to aggregate detections into a "Streetscape Design Quality" rating.
+## Key Findings
 
-::: {.grid}
-::: {.g-col-12 .g-col-md-6}
-## Tech Stack
-* **Python** (PyTorch/TensorFlow)
-* **ArcGIS** for spatial visualization
-* **Google Street View API**
-:::
-
-::: {.g-col-12 .g-col-md-6}
-## Impact
-This tool allows planners to objectively visualize street quality and prioritize interventions without the need for exhaustive manual fieldwork.
-:::
-:::
+* **Leakage-Free Ordinal Accuracy:** Under strict corridor-stratified evaluation, EfficientNet-B0 (4.01M parameters, 28.4 ms/frame) achieved **86.58% accuracy**, **0.9382 QWK** (95% CI [0.920, 0.954]), and **MAE 0.139**, with 96.7% of errors confined to adjacent tiers.
+* **Spatial Regularization:** First-order Gaussian Markov Random Field (GMRF) smoothing via NUTS reduced erratic corridor flip artifacts from 7.45 to 1.36 per corridor (**81.7% reduction**).
+* **Planning & Transit Impact:** Captures streetscape disparities missed by block-group indices (Spearman $\rho = 0.292$ vs. EPA NWI) and reduces modeled 15-minute transit walksheds by **34.1% on average** (17.1–51.9%) across 57 qualifying stops.

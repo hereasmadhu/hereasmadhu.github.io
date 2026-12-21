@@ -1,0 +1,22 @@
+---
+title: "Project Title"
+subtitle: "One-Line Technical Subtitle"
+order: 5
+categories: [Tag1, Tag2, Tag3]
+description: "Short 1-2 sentence summary displayed on the homepage and projects grid."
+---
+
+## Overview
+
+Describe the problem, agency/partner, and your role.
+
+## Methodology & Pipeline
+
+Add bullet points, or save a diagram as `assets/diagrams/<name>.svg` and embed it:
+
+<!-- ![](../assets/diagrams/my-project-pipeline.svg){.svg-pipeline fig-alt="Describe the diagram"} -->
+
+## Key Outcomes
+
+* Metric or deliverable 1
+* Metric or deliverable 2

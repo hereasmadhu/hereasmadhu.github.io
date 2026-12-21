@@ -1,100 +1,163 @@
 [
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Madhu Mausam Thapa · Salt Lake City, UT · Download PDF Resume · F-1 CPT Eligible for Summer 2027\n\n\n\n\nEducation\nPh.D., Transportation & Highway Engineering\nUniversity of Utah\nJan. 2024 – Expected Dec. 2028 | GPA: 3.97/4.00\nCoursework: Data Mining, Managing Data for & with ML, Computer Vision, Deep Learning for Image Analysis, Operations Research for Systems, Analytics for Systems Management, Transportation Planning, Traffic Operations Analysis.\nB.E., Civil Engineering\nTribhuvan University (IOE), Pulchowk Campus\nSep. 2015 – Nov. 2019 | 75.81%\nMerit Scholarship.\n\n\nTechnical Skills\nAI, Computer Vision & Data Science\nPython PyTorch YOLOv8 Mask2Former RF-DETR DINOv2 Dask PuLP NumPyro R Sensor Fusion (LiDAR/IMU/GPS)\nTransportation, GIS & Engineering\nArcGIS QGIS VISSIM TransCAD AutoCAD Civil 3D SW Road Geometric Design ITS & Asset Management\n\n\n\n\nRelevant Experience\n\nGraduate Research Assistant — Transportation AI & Asset Management\nUniversity of Utah | Salt Lake City, UT | Apr. 2025 – Present\n\nUSDOT ACTS Project R9 (for UDOT): Formulated a risk-aware sidewalk inspection pipeline coupling gain-invariant 199 Hz IMU/GPS inertial ranking with calibrated Bayesian sequential verification (YOLOv8m, RF-DETR-M, DINOv2) across 55.4 km (4,413 locations), cutting detector calls by ~6x while reducing expected decision loss by 12–14%.\nUDOT Data Bike Accessibility Study (Report UT-26.02): Built a ~$2,500 instrumented e-bike (dual 4K GoPro video, 200 Hz accelerometer, 10 Hz GNSS) and a jerk-triggered YOLOv8 pipeline, pretrained on RDD2022 and fine-tuned for 10 trail defect and obstruction classes, across 34 miles of Utah trails; delivered the final report to UDOT and a Streamlit GIS dashboard for maintenance review.\nScalable Spatial Pipelines: Engineered large-scale geospatial and computer vision workflows using PyTorch, Mask2Former, YOLOv8, RF-DETR, and Dask to evaluate surface roughness, clear zones, and accessibility barriers.\n\n\n\n\nTransportation Research Intern\nWall Consultant Group | Salt Lake City, UT | Feb. 2025 – May 2025\n\nComplete Streets & Walkability Layer: Trained a corridor-stratified ordinal EfficientNet-B0 model with Bayesian GMRF spatial smoothing (NumPyro/NUTS) across 169,408 street-view images on 255 Salt Lake County routes (86.58% accuracy, 0.938 QWK, 81.7% flip reduction).\n\n\n\n\nGraduate Teaching Assistant\nUniversity of Utah | Salt Lake City, UT | Jan. 2024 – May 2025\n\nTeaching Assistant for undergraduate Transportation Engineering (CVEEN 3520; Spring 2024, Fall 2024, Spring 2025) and Probability & Statistics (CVEEN 2310; Fall 2024); completed International Teaching Assistant (ITA) training.\n\n\n\n\nCivil Engineer\nNational Consultant | Kathmandu, Nepal | Nov. 2019 – Dec. 2023\n\nMechi Highway Geometric Design: Led geometric and pavement design of a 124 km four-lane highway per DoR standards using AutoCAD Civil 3D and SW Roads; conducted traffic count and axle load surveys alongside hydrological and hazard mapping.\nFeasibility & Project Delivery: Executed pre-feasibility and feasibility studies for road alignments and bridges; prepared Detailed Project Reports (DPRs), rate analyses, Bills of Quantities (BOQs), EOIs, and technical bid documents.\n\n\n\n\nSelected Publications & Technical Reports\n\n\n\n  \n    \n      Conference Paper\n      Accepted\n    \n    \n      Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment\n    \n    Thapa, M. M., Luitel, S., Jensen, M., Azin, B., Rashidi, A., & Marković, N. (2027)\n    ITS America Conference & Expo 2027, Salt Lake City, UT (Apr. 12–15, 2027)\n       · Project page →\n    \n  \n\n  \n    \n      Journal Article\n      Under Review\n    \n    \n      Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning\n    \n    Thapa, M. M., Luitel, S., Rashidi, A., & Marković, N. (2026)\n    Transportation Research Part A: Policy and Practice\n       · Project page →\n    \n  \n\n  \n    \n      Technical Report\n      Published\n    \n    \n      Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data\n    \n    Thapa, M. M., Luitel, S., Marković, N., Rashidi, A., & Chamberlin, R. (2026)\n    Utah Department of Transportation, Technical Report UT-26.02\n       · Project page →\n    \n  \n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Explore research and engineering projects across Active Asset Management, Computer Vision, Geospatial Analytics, and Highway Design.\n\n\n\n\n\n\n\n\n\n\n\nRisk-Aware Sidewalk Inspection (USDOT ACTS R9)\n\n\nInertial Priors & Calibrated Bayesian Sequential Verification\n\n\n\nUSDOT ACTS R9\n\nActive Asset Management\n\nBayesian DP\n\nComputer Vision\n\n\n\nActive USDOT/UDOT research coupling 199 Hz IMU/GPS ranking with calibrated sequential vision verification under detector budgets.\n\n\n\n\n\n\n\n\n\nUDOT Data Bike: Trail Accessibility\n\n\nLow-Cost Multimodal Sensing & YOLOv8 Defect Mapping (Report UT-26.02)\n\n\n\nUDOT\n\nComputer Vision\n\nYOLOv8\n\nMultimodal Sensors\n\nStreamlit\n\n\n\nUDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails.\n\n\n\n\n\n\n\n\n\nAI-Driven Walkability & Transit Accessibility\n\n\nOrdinal Deep Learning & Bayesian Spatial Smoothing (TR Part A Under Review)\n\n\n\nDeep Learning\n\nBayesian Smoothing\n\nStreet View Imagery\n\nTransit Planning\n\n\n\nScored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds.\n\n\n\n\n\n\n\n\n\nMechi Highway Geometric Design\n\n\nDetailed Design of 124 KM Four-Lane Infrastructure\n\n\n\nCivil Engineering\n\nAutoCAD Civil 3D\n\nHighway Design\n\n\n\nLed geometric and pavement design, traffic & axle load surveys, hydrological mapping, and DPR/BOQ delivery for a 124 km four-lane highway.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/acts-r9.html",
+    "href": "projects/acts-r9.html",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "section": "",
+    "text": "NoteProject Status: In Progress (USDOT ACTS Project R9 · Partner: UDOT)\n\n\n\nAdvancing Sidewalk Connectivity Through AI — Manuscript in preparation. Methods and deployment parameters are actively evolving as field validation expands."
+  },
+  {
+    "objectID": "projects/acts-r9.html#overview",
+    "href": "projects/acts-r9.html#overview",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "section": "Overview",
+    "text": "Overview\nProcessing every frame of a 30 Hz action-camera sidewalk survey (~108,000 frames per hour) is computationally wasteful, while raw object-detector confidences on oblique views are often miscalibrated and spatially correlated. Under USDOT ACTS Project R9 in partnership with the Utah Department of Transportation (UDOT), this project formulates sidewalk condition screening as a budgeted risk-aware sequential inspection problem."
+  },
+  {
+    "objectID": "projects/acts-r9.html#two-stage-inspection-pipeline",
+    "href": "projects/acts-r9.html#two-stage-inspection-pipeline",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "section": "Two-Stage Inspection Pipeline",
+    "text": "Two-Stage Inspection Pipeline"
+  },
+  {
+    "objectID": "projects/acts-r9.html#key-technical-contributions",
+    "href": "projects/acts-r9.html#key-technical-contributions",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "section": "Key Technical Contributions",
+    "text": "Key Technical Contributions\n\nGain-Invariant Inertial Screening: Converts 199 Hz gyroscope/accelerometer transients and 10 Hz GPS into within-recording exceedance ranks per kilometer, yielding a prior probability \\(\\pi(r)\\) invariant to sensor gain.\nCalibrated Correlated Visual Evidence: Maps detector boxes inside location-registered ROIs across \\(d \\in \\{2, 3, 4, 5, 7, 10\\}\\text{ m}\\) into discrete evidence symbols under a latent visibility regime (\\(J=3\\)), with cross-validated likelihood shrinkage raising posterior calibration slope from 0.50 to 0.90.\nDetector-Level Benchmarking: Evaluated YOLOv8m, RF-DETR-M (transformer detector), and DINOv2 ViT-B/14 under equal expected detector budgets, demonstrating that higher detection mAP does not automatically translate into lower decision loss without calibration."
+  },
+  {
+    "objectID": "projects/data-bike.html",
+    "href": "projects/data-bike.html",
+    "title": "UDOT Data Bike: Trail Accessibility",
+    "section": "",
+    "text": "NoteUDOT Technical Report, ITS America 2027 Paper & Live Demo\n\n\n\n\nReport: Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data for an Inclusive Active Transportation Network (UDOT Tech. Rep. UT-26.02 on ROSA P)\nConference Paper (Accepted): Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment, ITS America Conference & Expo 2027, Salt Lake City (Apr. 12–15, 2027). With Transpo Group co-authors M. Jensen and B. Azin.\nCode & Live App: GitHub Repository · Interactive Streamlit Dashboard"
+  },
+  {
+    "objectID": "projects/data-bike.html#overview",
+    "href": "projects/data-bike.html#overview",
+    "title": "UDOT Data Bike: Trail Accessibility",
+    "section": "Overview",
+    "text": "Overview\nFunded by the Utah Department of Transportation (UDOT), this project built a scalable, ~$2,500 “Data Bike” platform to replace subjective manual trail audits with automated, georeferenced condition screening across 34 miles of diverse Utah trails (9 Line, 3600 S SUP, Jordan River Parkway, D&RGW Rail Trail, and Porter Rockwell Trail)."
+  },
+  {
+    "objectID": "projects/data-bike.html#sensor-to-dashboard-pipeline",
+    "href": "projects/data-bike.html#sensor-to-dashboard-pipeline",
+    "title": "UDOT Data Bike: Trail Accessibility",
+    "section": "Sensor-to-Dashboard Pipeline",
+    "text": "Sensor-to-Dashboard Pipeline"
+  },
+  {
+    "objectID": "projects/data-bike.html#key-outcomes-metrics",
+    "href": "projects/data-bike.html#key-outcomes-metrics",
+    "title": "UDOT Data Bike: Trail Accessibility",
+    "section": "Key Outcomes & Metrics",
+    "text": "Key Outcomes & Metrics\n\nDataset & Cross-Domain Transfer: Curated 4,971 local trail annotations across 10 defect/context classes (potholes, longitudinal/transverse/alligator cracks, misalignments, vegetation, poles, debris, tactile paving, rail crossings) and pretrained on the public RDD2022 road-damage dataset (two-stage transfer learning: RDD2022 pretraining, then trail-specific fine-tuning with a frozen backbone).\nModel Performance: Achieved 0.621 mAP@0.5 and 0.345 mAP@0.5:0.95 on the held-out test set, running at 30–40 FPS (22–29 ms/frame) on a single RTX 4060 Laptop GPU.\nActionable DOT Delivery: Delivered a 3-year phased statewide deployment roadmap for UDOT UPLAN integration alongside a public Streamlit dashboard for pre/post-maintenance verification."
+  },
+  {
     "objectID": "projects/mechi-highway.html",
     "href": "projects/mechi-highway.html",
     "title": "Mechi Highway Geometric Design",
     "section": "",
-    "text": "While working at National Consultant, I served as a Civil Engineer for the detailed design of the Mechi Highway, a major 124 KM four-lane corridor."
+    "text": "Served as a Civil Engineer at National Consultant (Kathmandu, Nepal) for the detailed engineering survey and design of the Mechi Highway, a 124 km four-lane strategic road corridor."
   },
   {
     "objectID": "projects/mechi-highway.html#project-scope",
     "href": "projects/mechi-highway.html#project-scope",
     "title": "Mechi Highway Geometric Design",
     "section": "",
-    "text": "While working at National Consultant, I served as a Civil Engineer for the detailed design of the Mechi Highway, a major 124 KM four-lane corridor."
+    "text": "Served as a Civil Engineer at National Consultant (Kathmandu, Nepal) for the detailed engineering survey and design of the Mechi Highway, a 124 km four-lane strategic road corridor."
   },
   {
     "objectID": "projects/mechi-highway.html#key-responsibilities",
     "href": "projects/mechi-highway.html#key-responsibilities",
     "title": "Mechi Highway Geometric Design",
     "section": "Key Responsibilities",
-    "text": "Key Responsibilities\n\nGeometric Design: Designed horizontal and vertical alignments using SW Roads and AutoCAD ensuring compliance with DoR Standards.\nPavement Design: Calculated structural requirements for heavy traffic loading.\nHydrology & Hazard: Prepared hazard maps and hydrological studies for drainage design.\n\n\n\n\n\n\n\nNoteKey Deliverables\n\n\n\n\nDetailed Project Report (DPR)\nCost Estimates and Quantity Calculations (BOQ)\nTraffic Count & Axle Load Analysis"
+    "text": "Key Responsibilities\n\nGeometric Design: Designed horizontal and vertical alignments using SW Roads and AutoCAD Civil 3D in accordance with Department of Roads (DoR) standards.\nPavement & Traffic Analysis: Conducted traffic volume counts and axle load surveys to inform structural pavement design for heavy commercial loading.\nHydrology & Hazard Mapping: Prepared locality, hydrological, and hazard maps to support drainage structures and slope-protection design.\n\n\n\n\n\n\n\nTipKey Deliverables\n\n\n\n\nDetailed Project Report (DPR)\nRate Analysis, Cost Estimates & Bills of Quantities (BOQ)\nTraffic Count & Axle Load Analysis"
   },
   {
     "objectID": "projects/complete-streets.html",
     "href": "projects/complete-streets.html",
-    "title": "AI-Driven Walkability Assessment",
+    "title": "AI-Driven Walkability & Transit Accessibility",
     "section": "",
-    "text": "TipProject Snapshot\n\n\n\nRole: AI Developer & Researcher Client: Wall Consultant Group Outcome: Automated street scoring pipeline"
+    "text": "NotePublication Status: Under Review (Transportation Research Part A)\n\n\n\nBeyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning — Developed with Wall Consultant Group and supported by a USDOT SBIR grant."
   },
   {
     "objectID": "projects/complete-streets.html#overview",
     "href": "projects/complete-streets.html#overview",
-    "title": "AI-Driven Walkability Assessment",
+    "title": "AI-Driven Walkability & Transit Accessibility",
     "section": "Overview",
-    "text": "Overview\nAssessing the “walkability” of a street usually requires expensive manual audits. In this project, I developed a scalable pipeline to automate this process using street-level imagery."
+    "text": "Overview\nConventional walkability and transit-accessibility metrics measure network distance while ignoring the visual quality of the walking environment. This project builds a corridor-level pedestrian-environment quality layer across 169,408 street-view images spanning 255 routes in Salt Lake County, translating frame-level imagery into spatially coherent quality profiles (Poor, Average, Good, Excellent)."
   },
   {
-    "objectID": "projects/complete-streets.html#methodology",
-    "href": "projects/complete-streets.html#methodology",
-    "title": "AI-Driven Walkability Assessment",
-    "section": "Methodology",
-    "text": "Methodology\nWe identified key urban design elements that influence pedestrian comfort and prepared deep learning models to process thousands of images and assign quality scores.\n\nData Collection: Systematically collected street-level imagery across the network.\nModel Architecture: Utilized Computer Vision models to classify design elements (e.g., enclosure, greenery).\nScoring: Developed a methodology to aggregate detections into a “Streetscape Design Quality” rating."
+    "objectID": "projects/complete-streets.html#ordinal-bayesian-spatial-pipeline",
+    "href": "projects/complete-streets.html#ordinal-bayesian-spatial-pipeline",
+    "title": "AI-Driven Walkability & Transit Accessibility",
+    "section": "Ordinal & Bayesian Spatial Pipeline",
+    "text": "Ordinal & Bayesian Spatial Pipeline"
   },
   {
-    "objectID": "projects/complete-streets.html#tech-stack",
-    "href": "projects/complete-streets.html#tech-stack",
-    "title": "AI-Driven Walkability Assessment",
-    "section": "Tech Stack",
-    "text": "Tech Stack\n\nPython (PyTorch/TensorFlow)\nArcGIS for spatial visualization\nGoogle Street View API"
+    "objectID": "projects/complete-streets.html#key-findings",
+    "href": "projects/complete-streets.html#key-findings",
+    "title": "AI-Driven Walkability & Transit Accessibility",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nLeakage-Free Ordinal Accuracy: Under strict corridor-stratified evaluation, EfficientNet-B0 (4.01M parameters, 28.4 ms/frame) achieved 86.58% accuracy, 0.9382 QWK (95% CI [0.920, 0.954]), and MAE 0.139, with 96.7% of errors confined to adjacent tiers.\nSpatial Regularization: First-order Gaussian Markov Random Field (GMRF) smoothing via NUTS reduced erratic corridor flip artifacts from 7.45 to 1.36 per corridor (81.7% reduction).\nPlanning & Transit Impact: Captures streetscape disparities missed by block-group indices (Spearman \\(\\rho = 0.292\\) vs. EPA NWI) and reduces modeled 15-minute transit walksheds by 34.1% on average (17.1–51.9%) across 57 qualifying stops."
   },
   {
-    "objectID": "projects/complete-streets.html#impact",
-    "href": "projects/complete-streets.html#impact",
-    "title": "AI-Driven Walkability Assessment",
-    "section": "Impact",
-    "text": "Impact\nThis tool allows planners to objectively visualize street quality and prioritize interventions without the need for exhaustive manual fieldwork."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Resume",
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications & Reports",
     "section": "",
-    "text": "Education\nPhD, Transportation Engineering University of Utah Expected Dec 2028 | GPA: 3.97 Focus: Computer Vision, Deep Learning, Traffic Operations.\nBE, Civil Engineering Tribhuvan University (IOE) 2015 - 2019 Awards: Full Tuition Scholarship.\n\n\nTechnical Skills\nEngineering AutoCAD Civil 3D SW Road VISSIM\nData Science & AI Python PyTorch YOLO Computer Vision\nGeospatial ArcGIS Spatial Analysis\n\n\n\nExperience\n\nTransportation Research Intern\nWall Consultant Group | Salt Lake City, UT Feb 2025 - May 2025\n\nAI Implementation: Developed a deep learning methodology to rate streetscape design quality from street-level imagery.\nData Processing: Processed large-scale image datasets to assess urban design elements.\nVisualization: Created visualizations and models for final project deliverables to assist planning decisions.\n\n\n\n\nCivil Engineer\nNational Consultant | Kathmandu, Nepal Nov 2020 - Dec 2023\n\nHighway Design: Led the geometric design of the Mechi Highway, a 124 KM four-lane corridor.\nFeasibility Studies: Conducted pre-feasibility studies for various road alignments and bridges.\nCost Estimation: Performed rate analysis, cost estimation, and prepared BOQs and bid documents."
+    "text": "Peer-reviewed papers, conference presentations, and agency technical reports. Entries are generated from data/publications.yml.\n\n\n\n  \n    \n      Conference Paper\n      Accepted\n    \n    \n      Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment\n    \n    Thapa, M. M., Luitel, S., Jensen, M., Azin, B., Rashidi, A., & Marković, N. (2027)\n    ITS America Conference & Expo 2027, Salt Lake City, UT (Apr. 12–15, 2027)\n       · Project page →\n    \n  \n\n  \n    \n      Journal Article\n      Under Review\n    \n    \n      Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning\n    \n    Thapa, M. M., Luitel, S., Rashidi, A., & Marković, N. (2026)\n    Transportation Research Part A: Policy and Practice\n       · Project page →\n    \n  \n\n  \n    \n      Technical Report\n      Published\n    \n    \n      Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data\n    \n    Thapa, M. M., Luitel, S., Marković, N., Rashidi, A., & Chamberlin, R. (2026)\n    Utah Department of Transportation, Technical Report UT-26.02\n       · Project page →\n    \n  \n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Madhu Mausam Thapa",
     "section": "",
-    "text": "I am a PhD Candidate in Transportation and Highway Engineering at the University of Utah. My research modernizes public infrastructure management by integrating Computer Vision, Deep Learning, and Geometric Design.\nCurrently, I am working on optimizing asset management for public transit and active transportation networks.\n\n\n\n\nYears of experience designing major infrastructure, including 124 KM of highway alignments, bridges, and pavement structures.\n\n\n\n\n\nDeveloping AI pipelines and Deep Learning models to automatically assess street walkability and trail accessibility."
+    "text": "I am a PhD Candidate in Transportation and Highway Engineering at the University of Utah (3.97 GPA, expected Dec. 2028). My research modernizes public infrastructure management by integrating Computer Vision, Multimodal Sensor Fusion, Bayesian Modeling, and Geometric Design, with funded work for UDOT and USDOT (ACTS).\n\nSeeking a Summer 2027 internship in Transportation Data Science, Mobility AI, Applied Computer Vision, or ITS. Open to U.S. relocation or hybrid/remote (F-1 CPT eligible).\nDownload Resume (PDF) Publications Email Me"
   },
   {
     "objectID": "index.html#bridging-civil-engineering-ai",
     "href": "index.html#bridging-civil-engineering-ai",
     "title": "Madhu Mausam Thapa",
     "section": "",
-    "text": "I am a PhD Candidate in Transportation and Highway Engineering at the University of Utah. My research modernizes public infrastructure management by integrating Computer Vision, Deep Learning, and Geometric Design.\nCurrently, I am working on optimizing asset management for public transit and active transportation networks.\n\n\n\n\nYears of experience designing major infrastructure, including 124 KM of highway alignments, bridges, and pavement structures.\n\n\n\n\n\nDeveloping AI pipelines and Deep Learning models to automatically assess street walkability and trail accessibility."
+    "text": "I am a PhD Candidate in Transportation and Highway Engineering at the University of Utah (3.97 GPA, expected Dec. 2028). My research modernizes public infrastructure management by integrating Computer Vision, Multimodal Sensor Fusion, Bayesian Modeling, and Geometric Design, with funded work for UDOT and USDOT (ACTS).\n\nSeeking a Summer 2027 internship in Transportation Data Science, Mobility AI, Applied Computer Vision, or ITS. Open to U.S. relocation or hybrid/remote (F-1 CPT eligible).\nDownload Resume (PDF) Publications Email Me"
   },
   {
-    "objectID": "projects/data-bike.html",
-    "href": "projects/data-bike.html",
-    "title": "The Data Bike: Trail Accessibility",
-    "section": "",
-    "text": "As a Graduate Research Assistant at the University of Utah, I helped develop a low-cost “Data Bike” to assess trail conditions for users with limited mobility. The system produces actionable recommendations for maintenance, ensuring trails meet accessibility standards for all users."
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Madhu Mausam Thapa",
+    "section": "News",
+    "text": "News\n\n\n  \n    Dec 2026\n    Paper on computer vision-enabled trail condition screening accepted to the ITS America Conference & Expo 2027 (Salt Lake City, Apr. 12–15, 2027).\n  \n  \n    2026\n    UDOT Data Bike final report published as UDOT Technical Report UT-26.02. Link →\n  \n  \n    2026\n    Pedestrian-environment quality layer paper submitted to Transportation Research Part A (under review).\n  \n\nNo matching items"
   },
   {
-    "objectID": "projects/data-bike.html#overview",
-    "href": "projects/data-bike.html#overview",
-    "title": "The Data Bike: Trail Accessibility",
-    "section": "",
-    "text": "As a Graduate Research Assistant at the University of Utah, I helped develop a low-cost “Data Bike” to assess trail conditions for users with limited mobility. The system produces actionable recommendations for maintenance, ensuring trails meet accessibility standards for all users."
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Madhu Mausam Thapa",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\n\n\n\n\n\n\nRisk-Aware Sidewalk Inspection (USDOT ACTS R9)\n\n\nInertial Priors & Calibrated Bayesian Sequential Verification\n\n\nUSDOT ACTS R9\nActive Asset Management\nBayesian DP\nComputer Vision\n\n\nActive USDOT/UDOT research coupling 199 Hz IMU/GPS ranking with calibrated sequential vision verification under detector budgets.\n\n\n\n\n\n\n\n\n\nUDOT Data Bike: Trail Accessibility\n\n\nLow-Cost Multimodal Sensing & YOLOv8 Defect Mapping (Report UT-26.02)\n\n\nUDOT\nComputer Vision\nYOLOv8\nMultimodal Sensors\nStreamlit\n\n\nUDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails.\n\n\n\n\n\n\n\n\n\nAI-Driven Walkability & Transit Accessibility\n\n\nOrdinal Deep Learning & Bayesian Spatial Smoothing (TR Part A Under Review)\n\n\nDeep Learning\nBayesian Smoothing\nStreet View Imagery\nTransit Planning\n\n\nScored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds.\n\n\n\n\n\n\n\n\n\nMechi Highway Geometric Design\n\n\nDetailed Design of 124 KM Four-Lane Infrastructure\n\n\nCivil Engineering\nAutoCAD Civil 3D\nHighway Design\n\n\nLed geometric and pavement design, traffic & axle load surveys, hydrological mapping, and DPR/BOQ delivery for a 124 km four-lane highway.\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "projects/data-bike.html#the-system",
-    "href": "projects/data-bike.html#the-system",
-    "title": "The Data Bike: Trail Accessibility",
-    "section": "The System",
-    "text": "The System\nThe bike is instrumented with GPS, cameras, and accelerometers. My specific role involved:\n\nData Processing: Creating workflows to fuse sensor data with video feeds.\nComputer Vision: Applying AI techniques to detect surface roughness, clear zones, and gradient changes.\n\n\n\n\n\n\n\nNoteOutcomes\n\n\n\nThe system successfully identifies hazards and roughness, providing an automated method for ensuring trails remain accessible to users with disabilities."
+    "objectID": "index.html#what-i-bring",
+    "href": "index.html#what-i-bring",
+    "title": "Madhu Mausam Thapa",
+    "section": "What I Bring",
+    "text": "What I Bring\n\n\n\nHighway & Civil Engineering\n3+ years leading geometric and pavement design, including 124 km of four-lane highway alignments, feasibility studies, and traffic surveys.\n\n\n\n\nMobility AI & Computer Vision\nBuilding PyTorch, YOLOv8, Mask2Former, RF-DETR, and Bayesian spatial pipelines for DOT-scale sidewalk, trail, and streetscape auditing."
   }
 ]

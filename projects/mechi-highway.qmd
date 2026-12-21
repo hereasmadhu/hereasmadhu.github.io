@@ -1,23 +1,24 @@
 ---
 title: "Mechi Highway Geometric Design"
 subtitle: "Detailed Design of 124 KM Four-Lane Infrastructure"
-categories: [Civil Engineering, AutoCAD, Highway Design]
-image: ../assets/highway.jpg
+order: 4
+categories: [Civil Engineering, AutoCAD Civil 3D, Highway Design]
+description: "Led geometric and pavement design, traffic & axle load surveys, hydrological mapping, and DPR/BOQ delivery for a 124 km four-lane highway."
 ---
 
 ## Project Scope
 
-While working at **National Consultant**, I served as a Civil Engineer for the detailed design of the **Mechi Highway**, a major 124 KM four-lane corridor.
+Served as a Civil Engineer at **National Consultant** (Kathmandu, Nepal) for the detailed engineering survey and design of the **Mechi Highway**, a **124 km** four-lane strategic road corridor.
 
 ## Key Responsibilities
 
-* **Geometric Design:** Designed horizontal and vertical alignments using **SW Roads** and **AutoCAD** ensuring compliance with DoR Standards.
-* **Pavement Design:** Calculated structural requirements for heavy traffic loading.
-* **Hydrology & Hazard:** Prepared hazard maps and hydrological studies for drainage design.
+* **Geometric Design:** Designed horizontal and vertical alignments using **SW Roads** and **AutoCAD Civil 3D** in accordance with Department of Roads (DoR) standards.
+* **Pavement & Traffic Analysis:** Conducted traffic volume counts and axle load surveys to inform structural pavement design for heavy commercial loading.
+* **Hydrology & Hazard Mapping:** Prepared locality, hydrological, and hazard maps to support drainage structures and slope-protection design.
 
-::: {.callout-note icon=false}
+::: {.callout-tip}
 ## Key Deliverables
 * Detailed Project Report (DPR)
-* Cost Estimates and Quantity Calculations (BOQ)
+* Rate Analysis, Cost Estimates & Bills of Quantities (BOQ)
 * Traffic Count & Axle Load Analysis
 :::

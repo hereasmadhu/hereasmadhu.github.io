@@ -1,0 +1,34 @@
+# ---------------------------------------------------------------------------
+# Publications, conference papers & reports.
+# To add one: copy a block, edit fields, and re-render (quarto render).
+#   order  : lower numbers appear first
+#   status : free text badge, e.g. "Accepted", "Under Review", "Published"
+#   link   : optional URL (leave out if none)
+# ---------------------------------------------------------------------------
+- title: "Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment"
+  authors: "Thapa, M. M., Luitel, S., Jensen, M., Azin, B., Rashidi, A., & Marković, N."
+  year: 2027
+  venue: "ITS America Conference & Expo 2027, Salt Lake City, UT (Apr. 12–15, 2027)"
+  type: "Conference Paper"
+  status: "Accepted"
+  project: "projects/data-bike.html"
+  order: 1
+
+- title: "Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning"
+  authors: "Thapa, M. M., Luitel, S., Rashidi, A., & Marković, N."
+  year: 2026
+  venue: "Transportation Research Part A: Policy and Practice"
+  type: "Journal Article"
+  status: "Under Review"
+  project: "projects/complete-streets.html"
+  order: 2
+
+- title: "Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data"
+  authors: "Thapa, M. M., Luitel, S., Marković, N., Rashidi, A., & Chamberlin, R."
+  year: 2026
+  venue: "Utah Department of Transportation, Technical Report UT-26.02"
+  type: "Technical Report"
+  status: "Published"
+  link: "https://rosap.ntl.bts.gov/view/dot/89921"
+  project: "projects/data-bike.html"
+  order: 3

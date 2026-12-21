@@ -1,0 +1,15 @@
+---
+title: "Projects"
+format:
+  html:
+    toc: false
+listing:
+  contents: "projects/*.qmd"
+  type: grid
+  grid-columns: 2
+  categories: true
+  sort: "order"
+  fields: [title, subtitle, categories, description]
+---
+
+Explore research and engineering projects across **Active Asset Management**, **Computer Vision**, **Geospatial Analytics**, and **Highway Design**.

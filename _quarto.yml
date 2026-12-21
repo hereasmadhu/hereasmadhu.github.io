@@ -4,7 +4,12 @@ project:
 
 website:
   title: "Madhu Mausam Thapa"
-  description: "Civil Engineering & AI Portfolio"
+  description: "Transportation Engineering, Mobility AI & Computer Vision Portfolio"
+  site-url: https://hereasmadhu.github.io
+  open-graph: true
+  twitter-card: true
+  page-footer:
+    center: "© Madhu Mausam Thapa · Built with [Quarto](https://quarto.org)"
   navbar:
     background: primary
     search: false
@@ -13,14 +18,23 @@ website:
         href: index.qmd
       - text: "Projects"
         menu:
-          - text: "AI Trail Accessibility"
+          - text: "All Projects"
+            href: projects.qmd
+          - text: "Sidewalk AI (USDOT ACTS R9)"
+            href: projects/acts-r9.qmd
+          - text: "UDOT Data Bike (Trail AI)"
             href: projects/data-bike.qmd
           - text: "Walkability Computer Vision"
             href: projects/complete-streets.qmd
-          - text: "Highway Design"
+          - text: "Mechi Highway Design"
             href: projects/mechi-highway.qmd
+      - text: "Publications"
+        href: publications.qmd
       - text: "Resume"
         href: about.qmd
+      - icon: file-earmark-pdf
+        text: "CV (PDF)"
+        href: assets/Madhu-Resume.pdf
       - icon: linkedin
         href: https://linkedin.com/in/hereasmadhu
       - icon: github
@@ -30,7 +44,7 @@ website:
 
 format:
   html:
-    theme: litera # Changed from cosmo for a cleaner, modern font
+    theme: litera
     css: styles.css
     toc: true
     smooth-scroll: true

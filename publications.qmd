@@ -1,0 +1,18 @@
+---
+title: "Publications & Reports"
+format:
+  html:
+    toc: false
+listing:
+  id: pub-list
+  contents: data/publications.yml
+  template: _templates/publications.ejs
+  sort: "order"
+  sort-ui: false
+  filter-ui: false
+---
+
+Peer-reviewed papers, conference presentations, and agency technical reports. Entries are generated from `data/publications.yml`.
+
+::: {#pub-list}
+:::

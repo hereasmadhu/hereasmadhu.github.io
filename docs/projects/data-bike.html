@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="UDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails.">
 
-<title>The Data Bike: Trail Accessibility – Madhu Mausam Thapa</title>
+<title>UDOT Data Bike: Trail Accessibility – Madhu Mausam Thapa</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -72,6 +73,16 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="UDOT Data Bike: Trail Accessibility – Madhu Mausam Thapa">
+<meta property="og:description" content="UDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails.">
+<meta property="og:image" content="https://hereasmadhu.github.io/assets/diagrams/data-bike-pipeline.svg">
+<meta property="og:site_name" content="Madhu Mausam Thapa">
+<meta property="og:image:alt" content="Data Bike pipeline: capture, jerk trigger, YOLOv8 detection, GIS dashboard">
+<meta name="twitter:title" content="UDOT Data Bike: Trail Accessibility – Madhu Mausam Thapa">
+<meta name="twitter:description" content="UDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails.">
+<meta name="twitter:image" content="https://hereasmadhu.github.io/assets/diagrams/data-bike-pipeline.svg">
+<meta name="twitter:image:alt" content="Data Bike pipeline: capture, jerk trigger, YOLOv8 detection, GIS dashboard">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -100,8 +111,16 @@ ul.task-list li input[type="checkbox"] {
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-projects">    
         <li>
+    <a class="dropdown-item" href="../projects.html">
+ <span class="dropdown-text">All Projects</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../projects/acts-r9.html">
+ <span class="dropdown-text">Sidewalk AI (USDOT ACTS R9)</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="../projects/data-bike.html">
- <span class="dropdown-text">AI Trail Accessibility</span></a>
+ <span class="dropdown-text">UDOT Data Bike (Trail AI)</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../projects/complete-streets.html">
@@ -109,13 +128,22 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="../projects/mechi-highway.html">
- <span class="dropdown-text">Highway Design</span></a>
+ <span class="dropdown-text">Mechi Highway Design</span></a>
   </li>  
     </ul>
   </li>
   <li class="nav-item">
+    <a class="nav-link" href="../publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../about.html"> 
 <span class="menu-text">Resume</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../assets/Madhu-Resume.pdf"> <i class="bi bi-file-earmark-pdf" role="img">
+</i> 
+<span class="menu-text">CV (PDF)</span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://linkedin.com/in/hereasmadhu"> <i class="bi bi-linkedin" role="img">
@@ -149,7 +177,8 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
-  <li><a href="#the-system" id="toc-the-system" class="nav-link" data-scroll-target="#the-system">The System</a></li>
+  <li><a href="#sensor-to-dashboard-pipeline" id="toc-sensor-to-dashboard-pipeline" class="nav-link" data-scroll-target="#sensor-to-dashboard-pipeline">Sensor-to-Dashboard Pipeline</a></li>
+  <li><a href="#key-outcomes-metrics" id="toc-key-outcomes-metrics" class="nav-link" data-scroll-target="#key-outcomes-metrics">Key Outcomes &amp; Metrics</a></li>
   </ul>
 </nav>
     </div>
@@ -158,15 +187,22 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">The Data Bike: Trail Accessibility</h1>
-<p class="subtitle lead">Multimodal Sensing for Active Transportation Monitoring</p>
+<h1 class="title">UDOT Data Bike: Trail Accessibility</h1>
+<p class="subtitle lead">Low-Cost Multimodal Sensing &amp; YOLOv8 Defect Mapping (Report UT-26.02)</p>
   <div class="quarto-categories">
-    <div class="quarto-category">IoT</div>
-    <div class="quarto-category">Sensors</div>
+    <div class="quarto-category">UDOT</div>
     <div class="quarto-category">Computer Vision</div>
+    <div class="quarto-category">YOLOv8</div>
+    <div class="quarto-category">Multimodal Sensors</div>
+    <div class="quarto-category">Streamlit</div>
   </div>
   </div>
 
+<div>
+  <div class="description">
+    UDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -181,30 +217,38 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="overview" class="level2">
-<h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>As a <strong>Graduate Research Assistant at the University of Utah</strong>, I helped develop a low-cost “Data Bike” to assess trail conditions for users with limited mobility. The system produces actionable recommendations for maintenance, ensuring trails meet accessibility standards for all users.</p>
-</section>
-<section id="the-system" class="level2">
-<h2 class="anchored" data-anchor-id="the-system">The System</h2>
-<p>The bike is instrumented with GPS, cameras, and accelerometers. My specific role involved:</p>
-<ul>
-<li><strong>Data Processing:</strong> Creating workflows to fuse sensor data with video feeds.</li>
-<li><strong>Computer Vision:</strong> Applying AI techniques to detect surface roughness, clear zones, and gradient changes.</li>
-</ul>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Outcomes
+<span class="screen-reader-only">Note</span>UDOT Technical Report, ITS America 2027 Paper &amp; Live Demo
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The system successfully identifies hazards and roughness, providing an automated method for ensuring trails remain accessible to users with disabilities.</p>
+<ul>
+<li><strong>Report:</strong> <em>Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data for an Inclusive Active Transportation Network</em> (<a href="https://rosap.ntl.bts.gov/view/dot/89921">UDOT Tech. Rep.&nbsp;UT-26.02 on ROSA P</a>)</li>
+<li><strong>Conference Paper (Accepted):</strong> <em>Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment</em>, <strong>ITS America Conference &amp; Expo 2027</strong>, Salt Lake City (Apr.&nbsp;12–15, 2027). With Transpo Group co-authors M. Jensen and B. Azin.</li>
+<li><strong>Code &amp; Live App:</strong> <a href="https://github.com/hereasmadhu/data_bike">GitHub Repository</a> · <a href="https://databike-dashboard-demo.streamlit.app/">Interactive Streamlit Dashboard</a></li>
+</ul>
 </div>
 </div>
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>Funded by the <strong>Utah Department of Transportation (UDOT)</strong>, this project built a scalable, ~$2,500 “Data Bike” platform to replace subjective manual trail audits with automated, georeferenced condition screening across <strong>34 miles</strong> of diverse Utah trails (9 Line, 3600 S SUP, Jordan River Parkway, D&amp;RGW Rail Trail, and Porter Rockwell Trail).</p>
+</section>
+<section id="sensor-to-dashboard-pipeline" class="level2">
+<h2 class="anchored" data-anchor-id="sensor-to-dashboard-pipeline">Sensor-to-Dashboard Pipeline</h2>
+<p><img src="../assets/diagrams/data-bike-pipeline.svg" class="svg-pipeline img-fluid" alt="Data Bike pipeline: capture, jerk trigger, YOLOv8 detection, GIS dashboard"></p>
+</section>
+<section id="key-outcomes-metrics" class="level2">
+<h2 class="anchored" data-anchor-id="key-outcomes-metrics">Key Outcomes &amp; Metrics</h2>
+<ul>
+<li><strong>Dataset &amp; Cross-Domain Transfer:</strong> Curated <strong>4,971 local trail annotations</strong> across 10 defect/context classes (potholes, longitudinal/transverse/alligator cracks, misalignments, vegetation, poles, debris, tactile paving, rail crossings) and pretrained on the public <strong>RDD2022</strong> road-damage dataset (two-stage transfer learning: RDD2022 pretraining, then trail-specific fine-tuning with a frozen backbone).</li>
+<li><strong>Model Performance:</strong> Achieved <strong>0.621 mAP@0.5</strong> and <strong>0.345 mAP@0.5:0.95</strong> on the held-out test set, running at <strong>30–40 FPS</strong> (22–29 ms/frame) on a single RTX 4060 Laptop GPU.</li>
+<li><strong>Actionable DOT Delivery:</strong> Delivered a 3-year phased statewide deployment roadmap for UDOT UPLAN integration alongside a public Streamlit dashboard for pre/post-maintenance verification.</li>
+</ul>
 
 
 </section>
@@ -283,7 +327,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/hereasmadhu\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -611,6 +655,19 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© Madhu Mausam Thapa · Built with <a href="https://quarto.org">Quarto</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 

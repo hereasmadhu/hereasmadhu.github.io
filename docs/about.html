@@ -30,6 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -68,10 +70,72 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-about-pubs .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-authors','listing-year','listing-venue','listing-type','listing-status','listing-project','listing-order','listing-link',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-venue","listing-type","listing-status","listing-project","listing-order","listing-link"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-about-pubs'] = new List('listing-about-pubs', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Resume – Madhu Mausam Thapa">
+<meta property="og:site_name" content="Madhu Mausam Thapa">
+<meta name="twitter:title" content="Resume – Madhu Mausam Thapa">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -100,8 +164,16 @@ ul.task-list li input[type="checkbox"] {
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-projects">    
         <li>
+    <a class="dropdown-item" href="./projects.html">
+ <span class="dropdown-text">All Projects</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./projects/acts-r9.html">
+ <span class="dropdown-text">Sidewalk AI (USDOT ACTS R9)</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./projects/data-bike.html">
- <span class="dropdown-text">AI Trail Accessibility</span></a>
+ <span class="dropdown-text">UDOT Data Bike (Trail AI)</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./projects/complete-streets.html">
@@ -109,13 +181,22 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./projects/mechi-highway.html">
- <span class="dropdown-text">Highway Design</span></a>
+ <span class="dropdown-text">Mechi Highway Design</span></a>
   </li>  
     </ul>
   </li>
   <li class="nav-item">
+    <a class="nav-link" href="./publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link active" href="./about.html" aria-current="page"> 
 <span class="menu-text">Resume</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./assets/Madhu-Resume.pdf"> <i class="bi bi-file-earmark-pdf" role="img">
+</i> 
+<span class="menu-text">CV (PDF)</span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://linkedin.com/in/hereasmadhu"> <i class="bi bi-linkedin" role="img">
@@ -166,49 +247,126 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="hero-cta">
+<p><strong>Madhu Mausam Thapa</strong> · Salt Lake City, UT · <a href="assets/Madhu-Resume.pdf">Download PDF Resume</a> · F-1 CPT Eligible for Summer 2027</p>
+</div>
 <div class="grid">
 <div class="g-col-12 g-col-md-4">
 <section id="education" class="level3">
 <h3 class="anchored" data-anchor-id="education">Education</h3>
-<p><strong>PhD, Transportation Engineering</strong> <em>University of Utah</em> <em>Expected Dec 2028 | GPA: 3.97</em> Focus: Computer Vision, Deep Learning, Traffic Operations.</p>
-<p><strong>BE, Civil Engineering</strong> <em>Tribhuvan University (IOE)</em> <em>2015 - 2019</em> Awards: Full Tuition Scholarship.</p>
+<p><strong>Ph.D., Transportation &amp; Highway Engineering</strong><br>
+<em>University of Utah</em><br>
+<em>Jan.&nbsp;2024 – Expected Dec.&nbsp;2028 | GPA: 3.97/4.00</em><br>
+Coursework: Data Mining, Managing Data for &amp; with ML, Computer Vision, Deep Learning for Image Analysis, Operations Research for Systems, Analytics for Systems Management, Transportation Planning, Traffic Operations Analysis.</p>
+<p><strong>B.E., Civil Engineering</strong><br>
+<em>Tribhuvan University (IOE), Pulchowk Campus</em><br>
+<em>Sep.&nbsp;2015 – Nov.&nbsp;2019 | 75.81%</em><br>
+Merit Scholarship.</p>
 </section>
 <section id="technical-skills" class="level3">
 <h3 class="anchored" data-anchor-id="technical-skills">Technical Skills</h3>
-<p><strong>Engineering</strong> <span class="skill-tag">AutoCAD</span> <span class="skill-tag">Civil 3D</span> <span class="skill-tag">SW Road</span> <span class="skill-tag">VISSIM</span></p>
-<p><strong>Data Science &amp; AI</strong> <span class="skill-tag">Python</span> <span class="skill-tag">PyTorch</span> <span class="skill-tag">YOLO</span> <span class="skill-tag">Computer Vision</span></p>
-<p><strong>Geospatial</strong> <span class="skill-tag">ArcGIS</span> <span class="skill-tag">Spatial Analysis</span></p>
+<p><strong>AI, Computer Vision &amp; Data Science</strong><br>
+<span class="skill-tag">Python</span> <span class="skill-tag">PyTorch</span> <span class="skill-tag">YOLOv8</span> <span class="skill-tag">Mask2Former</span> <span class="skill-tag">RF-DETR</span> <span class="skill-tag">DINOv2</span> <span class="skill-tag">Dask</span> <span class="skill-tag">PuLP</span> <span class="skill-tag">NumPyro</span> <span class="skill-tag">R</span> <span class="skill-tag">Sensor Fusion (LiDAR/IMU/GPS)</span></p>
+<p><strong>Transportation, GIS &amp; Engineering</strong><br>
+<span class="skill-tag">ArcGIS</span> <span class="skill-tag">QGIS</span> <span class="skill-tag">VISSIM</span> <span class="skill-tag">TransCAD</span> <span class="skill-tag">AutoCAD Civil 3D</span> <span class="skill-tag">SW Road</span> <span class="skill-tag">Geometric Design</span> <span class="skill-tag">ITS &amp; Asset Management</span></p>
 </section>
 </div>
-<section id="experience" class="level3 g-col-12 g-col-md-8">
-<h3 class="anchored" data-anchor-id="experience">Experience</h3>
+<div class="g-col-12 g-col-md-8">
+<section id="relevant-experience" class="level3">
+<h3 class="anchored" data-anchor-id="relevant-experience">Relevant Experience</h3>
+<section id="graduate-research-assistant-transportation-ai-asset-management" class="level4">
+<h4 class="anchored" data-anchor-id="graduate-research-assistant-transportation-ai-asset-management"><strong>Graduate Research Assistant — Transportation AI &amp; Asset Management</strong></h4>
+<p><strong>University of Utah</strong> | <em>Salt Lake City, UT</em> | <em>Apr.&nbsp;2025 – Present</em></p>
+<ul>
+<li><strong>USDOT ACTS Project R9 (for UDOT):</strong> Formulated a risk-aware sidewalk inspection pipeline coupling gain-invariant 199 Hz IMU/GPS inertial ranking with calibrated Bayesian sequential verification (YOLOv8m, RF-DETR-M, DINOv2) across 55.4 km (4,413 locations), cutting detector calls by ~6x while reducing expected decision loss by 12–14%.</li>
+<li><strong>UDOT Data Bike Accessibility Study (Report UT-26.02):</strong> Built a ~$2,500 instrumented e-bike (dual 4K GoPro video, 200 Hz accelerometer, 10 Hz GNSS) and a jerk-triggered YOLOv8 pipeline, pretrained on RDD2022 and fine-tuned for 10 trail defect and obstruction classes, across 34 miles of Utah trails; delivered the final report to UDOT and a Streamlit GIS dashboard for maintenance review.</li>
+<li><strong>Scalable Spatial Pipelines:</strong> Engineered large-scale geospatial and computer vision workflows using PyTorch, Mask2Former, YOLOv8, RF-DETR, and Dask to evaluate surface roughness, clear zones, and accessibility barriers.</li>
+</ul>
+<hr>
+</section>
 <section id="transportation-research-intern" class="level4">
 <h4 class="anchored" data-anchor-id="transportation-research-intern"><strong>Transportation Research Intern</strong></h4>
-<p><strong>Wall Consultant Group</strong> | <em>Salt Lake City, UT</em> <em>Feb 2025 - May 2025</em></p>
+<p><strong>Wall Consultant Group</strong> | <em>Salt Lake City, UT</em> | <em>Feb.&nbsp;2025 – May 2025</em></p>
 <ul>
-<li><strong>AI Implementation:</strong> Developed a deep learning methodology to rate streetscape design quality from street-level imagery.</li>
-<li><strong>Data Processing:</strong> Processed large-scale image datasets to assess urban design elements.</li>
-<li><strong>Visualization:</strong> Created visualizations and models for final project deliverables to assist planning decisions.</li>
+<li><strong>Complete Streets &amp; Walkability Layer:</strong> Trained a corridor-stratified ordinal EfficientNet-B0 model with Bayesian GMRF spatial smoothing (NumPyro/NUTS) across 169,408 street-view images on 255 Salt Lake County routes (86.58% accuracy, 0.938 QWK, 81.7% flip reduction).</li>
+</ul>
+<hr>
+</section>
+<section id="graduate-teaching-assistant" class="level4">
+<h4 class="anchored" data-anchor-id="graduate-teaching-assistant"><strong>Graduate Teaching Assistant</strong></h4>
+<p><strong>University of Utah</strong> | <em>Salt Lake City, UT</em> | <em>Jan.&nbsp;2024 – May 2025</em></p>
+<ul>
+<li>Teaching Assistant for undergraduate <strong>Transportation Engineering</strong> (CVEEN 3520; Spring 2024, Fall 2024, Spring 2025) and <strong>Probability &amp; Statistics</strong> (CVEEN 2310; Fall 2024); completed International Teaching Assistant (ITA) training.</li>
 </ul>
 <hr>
 </section>
 <section id="civil-engineer" class="level4">
 <h4 class="anchored" data-anchor-id="civil-engineer"><strong>Civil Engineer</strong></h4>
-<p><strong>National Consultant</strong> | <em>Kathmandu, Nepal</em> <em>Nov 2020 - Dec 2023</em></p>
+<p><strong>National Consultant</strong> | <em>Kathmandu, Nepal</em> | <em>Nov.&nbsp;2019 – Dec.&nbsp;2023</em></p>
 <ul>
-<li><strong>Highway Design:</strong> Led the geometric design of the <strong>Mechi Highway</strong>, a 124 KM four-lane corridor.</li>
-<li><strong>Feasibility Studies:</strong> Conducted pre-feasibility studies for various road alignments and bridges.</li>
-<li><strong>Cost Estimation:</strong> Performed rate analysis, cost estimation, and prepared BOQs and bid documents.</li>
+<li><strong>Mechi Highway Geometric Design:</strong> Led geometric and pavement design of a 124 km four-lane highway per DoR standards using AutoCAD Civil 3D and SW Roads; conducted traffic count and axle load surveys alongside hydrological and hazard mapping.</li>
+<li><strong>Feasibility &amp; Project Delivery:</strong> Executed pre-feasibility and feasibility studies for road alignments and bridges; prepared Detailed Project Reports (DPRs), rate analyses, Bills of Quantities (BOQs), EOIs, and technical bid documents.</li>
 </ul>
-</section></section></div>
-</main></div>
+</section>
+</section>
+<section id="selected-publications-technical-reports" class="level3">
+<h3 class="anchored" data-anchor-id="selected-publications-technical-reports">Selected Publications &amp; Technical Reports</h3>
+<div id="listing-about-pubs" class="quarto-listing quarto-listing-container-custom">
+<ol class="pub-list">
+
+  <li data-index="0">
+    <div class="pub-meta">
+      <span class="pub-type">Conference Paper</span>
+      <span class="pub-status pub-status-accepted">Accepted</span>
+    </div>
+    <div class="pub-title">
+      Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment
+    </div>
+    <div class="pub-authors"><strong>Thapa, M. M.</strong>, Luitel, S., Jensen, M., Azin, B., Rashidi, A., &amp; Marković, N. (2027)</div>
+    <div class="pub-venue"><em>ITS America Conference &amp; Expo 2027, Salt Lake City, UT (Apr. 12–15, 2027)</em>
+       · <a href="projects/data-bike.html">Project page →</a>
+    </div>
+  </li>
+
+  <li data-index="1">
+    <div class="pub-meta">
+      <span class="pub-type">Journal Article</span>
+      <span class="pub-status pub-status-under-review">Under Review</span>
+    </div>
+    <div class="pub-title">
+      Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning
+    </div>
+    <div class="pub-authors"><strong>Thapa, M. M.</strong>, Luitel, S., Rashidi, A., &amp; Marković, N. (2026)</div>
+    <div class="pub-venue"><em>Transportation Research Part A: Policy and Practice</em>
+       · <a href="projects/complete-streets.html">Project page →</a>
+    </div>
+  </li>
+
+  <li data-index="2">
+    <div class="pub-meta">
+      <span class="pub-type">Technical Report</span>
+      <span class="pub-status pub-status-published">Published</span>
+    </div>
+    <div class="pub-title">
+      <a href="https://rosap.ntl.bts.gov/view/dot/89921">Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data</a>
+    </div>
+    <div class="pub-authors"><strong>Thapa, M. M.</strong>, Luitel, S., Marković, N., Rashidi, A., &amp; Chamberlin, R. (2026)</div>
+    <div class="pub-venue"><em>Utah Department of Transportation, Technical Report UT-26.02</em>
+       · <a href="projects/data-bike.html">Project page →</a>
+    </div>
+  </li>
+
+</ol>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+</div>
+</div>
 
 
 
 
-
-
- <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -282,7 +440,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/hereasmadhu\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -609,7 +767,20 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
- <!-- /content -->
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© Madhu Mausam Thapa · Built with <a href="https://quarto.org">Quarto</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 

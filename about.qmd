@@ -3,65 +3,97 @@ title: "Resume"
 format:
   html:
     toc: false
+listing:
+  id: about-pubs
+  contents: data/publications.yml
+  template: _templates/publications.ejs
+  sort: "order"
 ---
 
-<div class="grid">
+::: {.hero-cta}
+**Madhu Mausam Thapa** · Salt Lake City, UT · [Download PDF Resume](assets/Madhu-Resume.pdf) · F-1 CPT Eligible for Summer 2027
+:::
 
-<div class="g-col-12 g-col-md-4">
+::::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
 
 ### Education
 
-**PhD, Transportation Engineering**
-*University of Utah*
-*Expected Dec 2028 | GPA: 3.97*
-Focus: Computer Vision, Deep Learning, Traffic Operations.
+**Ph.D., Transportation & Highway Engineering**  
+*University of Utah*  
+*Jan. 2024 – Expected Dec. 2028 | GPA: 3.97/4.00*  
+Coursework: Data Mining, Managing Data for & with ML, Computer Vision, Deep Learning for Image Analysis, Operations Research for Systems, Analytics for Systems Management, Transportation Planning, Traffic Operations Analysis.
 
-**BE, Civil Engineering**
-*Tribhuvan University (IOE)*
-*2015 - 2019*
-Awards: Full Tuition Scholarship.
+**B.E., Civil Engineering**  
+*Tribhuvan University (IOE), Pulchowk Campus*  
+*Sep. 2015 – Nov. 2019 | 75.81%*  
+Merit Scholarship.
 
 ### Technical Skills
 
-**Engineering**
-[AutoCAD]{.skill-tag}
-[Civil 3D]{.skill-tag}
-[SW Road]{.skill-tag}
-[VISSIM]{.skill-tag}
-
-**Data Science & AI**
+**AI, Computer Vision & Data Science**  
 [Python]{.skill-tag}
 [PyTorch]{.skill-tag}
-[YOLO]{.skill-tag}
-[Computer Vision]{.skill-tag}
+[YOLOv8]{.skill-tag}
+[Mask2Former]{.skill-tag}
+[RF-DETR]{.skill-tag}
+[DINOv2]{.skill-tag}
+[Dask]{.skill-tag}
+[PuLP]{.skill-tag}
+[NumPyro]{.skill-tag}
+[R]{.skill-tag}
+[Sensor Fusion (LiDAR/IMU/GPS)]{.skill-tag}
 
-**Geospatial**
+**Transportation, GIS & Engineering**  
 [ArcGIS]{.skill-tag}
-[Spatial Analysis]{.skill-tag}
+[QGIS]{.skill-tag}
+[VISSIM]{.skill-tag}
+[TransCAD]{.skill-tag}
+[AutoCAD Civil 3D]{.skill-tag}
+[SW Road]{.skill-tag}
+[Geometric Design]{.skill-tag}
+[ITS & Asset Management]{.skill-tag}
 
-</div>
+:::
 
-<div class="g-col-12 g-col-md-8">
+::: {.g-col-12 .g-col-md-8}
 
-### Experience
+### Relevant Experience
+
+#### **Graduate Research Assistant — Transportation AI & Asset Management**
+**University of Utah** | *Salt Lake City, UT* | *Apr. 2025 – Present*
+
+* **USDOT ACTS Project R9 (for UDOT):** Formulated a risk-aware sidewalk inspection pipeline coupling gain-invariant 199 Hz IMU/GPS inertial ranking with calibrated Bayesian sequential verification (YOLOv8m, RF-DETR-M, DINOv2) across 55.4 km (4,413 locations), cutting detector calls by ~6x while reducing expected decision loss by 12–14%.
+* **UDOT Data Bike Accessibility Study (Report UT-26.02):** Built a ~\$2,500 instrumented e-bike (dual 4K GoPro video, 200 Hz accelerometer, 10 Hz GNSS) and a jerk-triggered YOLOv8 pipeline, pretrained on RDD2022 and fine-tuned for 10 trail defect and obstruction classes, across 34 miles of Utah trails; delivered the final report to UDOT and a Streamlit GIS dashboard for maintenance review.
+* **Scalable Spatial Pipelines:** Engineered large-scale geospatial and computer vision workflows using PyTorch, Mask2Former, YOLOv8, RF-DETR, and Dask to evaluate surface roughness, clear zones, and accessibility barriers.
+
+---
 
 #### **Transportation Research Intern**
-**Wall Consultant Group** | *Salt Lake City, UT*
-*Feb 2025 - May 2025*
+**Wall Consultant Group** | *Salt Lake City, UT* | *Feb. 2025 – May 2025*
 
-* **AI Implementation:** Developed a deep learning methodology to rate streetscape design quality from street-level imagery.
-* **Data Processing:** Processed large-scale image datasets to assess urban design elements.
-* **Visualization:** Created visualizations and models for final project deliverables to assist planning decisions.
+* **Complete Streets & Walkability Layer:** Trained a corridor-stratified ordinal EfficientNet-B0 model with Bayesian GMRF spatial smoothing (NumPyro/NUTS) across 169,408 street-view images on 255 Salt Lake County routes (86.58% accuracy, 0.938 QWK, 81.7% flip reduction).
 
-<hr>
+---
+
+#### **Graduate Teaching Assistant**
+**University of Utah** | *Salt Lake City, UT* | *Jan. 2024 – May 2025*
+
+* Teaching Assistant for undergraduate **Transportation Engineering** (CVEEN 3520; Spring 2024, Fall 2024, Spring 2025) and **Probability & Statistics** (CVEEN 2310; Fall 2024); completed International Teaching Assistant (ITA) training.
+
+---
 
 #### **Civil Engineer**
-**National Consultant** | *Kathmandu, Nepal*
-*Nov 2020 - Dec 2023*
+**National Consultant** | *Kathmandu, Nepal* | *Nov. 2019 – Dec. 2023*
 
-* **Highway Design:** Led the geometric design of the **Mechi Highway**, a 124 KM four-lane corridor.
-* **Feasibility Studies:** Conducted pre-feasibility studies for various road alignments and bridges.
-* **Cost Estimation:** Performed rate analysis, cost estimation, and prepared BOQs and bid documents.
+* **Mechi Highway Geometric Design:** Led geometric and pavement design of a 124 km four-lane highway per DoR standards using AutoCAD Civil 3D and SW Roads; conducted traffic count and axle load surveys alongside hydrological and hazard mapping.
+* **Feasibility & Project Delivery:** Executed pre-feasibility and feasibility studies for road alignments and bridges; prepared Detailed Project Reports (DPRs), rate analyses, Bills of Quantities (BOQs), EOIs, and technical bid documents.
 
-</div>
-</div>
+### Selected Publications & Technical Reports
+
+::: {#about-pubs}
+:::
+
+:::
+:::::

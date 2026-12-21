@@ -1,0 +1,26 @@
+---
+title: "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)"
+subtitle: "Inertial Priors & Calibrated Bayesian Sequential Verification"
+order: 1
+categories: [USDOT ACTS R9, Active Asset Management, Bayesian DP, Computer Vision]
+description: "Active USDOT/UDOT research coupling 199 Hz IMU/GPS ranking with calibrated sequential vision verification under detector budgets."
+---
+
+::: {.callout-note}
+## Project Status: In Progress (USDOT ACTS Project R9 · Partner: UDOT)
+*Advancing Sidewalk Connectivity Through AI* — Manuscript in preparation. Methods and deployment parameters are actively evolving as field validation expands.
+:::
+
+## Overview
+
+Processing every frame of a 30 Hz action-camera sidewalk survey (~108,000 frames per hour) is computationally wasteful, while raw object-detector confidences on oblique views are often miscalibrated and spatially correlated. Under **USDOT ACTS Project R9** in partnership with the **Utah Department of Transportation (UDOT)**, this project formulates sidewalk condition screening as a **budgeted risk-aware sequential inspection problem**.
+
+## Two-Stage Inspection Pipeline
+
+![](../assets/diagrams/acts-r9-pipeline.svg){.svg-pipeline fig-alt="Two-stage sidewalk inspection pipeline: inertial prior then calibrated Bayesian visual verification"}
+
+## Key Technical Contributions
+
+* **Gain-Invariant Inertial Screening:** Converts 199 Hz gyroscope/accelerometer transients and 10 Hz GPS into within-recording exceedance ranks per kilometer, yielding a prior probability $\pi(r)$ invariant to sensor gain.
+* **Calibrated Correlated Visual Evidence:** Maps detector boxes inside location-registered ROIs across $d \in \{2, 3, 4, 5, 7, 10\}\text{ m}$ into discrete evidence symbols under a latent visibility regime ($J=3$), with cross-validated likelihood shrinkage raising posterior calibration slope from **0.50 to 0.90**.
+* **Detector-Level Benchmarking:** Evaluated **YOLOv8m**, **RF-DETR-M** (transformer detector), and **DINOv2 ViT-B/14** under equal expected detector budgets, demonstrating that higher detection mAP does not automatically translate into lower decision loss without calibration.
