@@ -1,19 +1,10 @@
 [
   {
-    "listing": "/projects.html",
-    "items": [
-      "/projects/acts-r9.html",
-      "/projects/data-bike.html",
-      "/projects/complete-streets.html",
-      "/projects/mechi-highway.html"
-    ]
-  },
-  {
     "listing": "/about.html",
     "items": []
   },
   {
-    "listing": "/index.html",
+    "listing": "/projects.html",
     "items": [
       "/projects/acts-r9.html",
       "/projects/data-bike.html",
@@ -24,5 +15,14 @@
   {
     "listing": "/publications.html",
     "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/projects/acts-r9.html",
+      "/projects/data-bike.html",
+      "/projects/complete-streets.html",
+      "/projects/mechi-highway.html"
+    ]
   }
 ]

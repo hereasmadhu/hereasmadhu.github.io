@@ -32,9 +32,6 @@ website:
         href: publications.qmd
       - text: "Resume"
         href: about.qmd
-      - icon: file-earmark-pdf
-        text: "CV (PDF)"
-        href: assets/Madhu-Resume.pdf
       - icon: linkedin
         href: https://linkedin.com/in/hereasmadhu
       - icon: github
@@ -44,6 +41,10 @@ website:
 
 format:
   html:
+    grid:
+      body-width: 1100px
+      margin-width: 220px
+      gutter-width: 1.5rem
     theme: litera
     css: styles.css
     toc: true

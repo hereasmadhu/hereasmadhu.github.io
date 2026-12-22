@@ -11,7 +11,9 @@ listing:
 ---
 
 ::: {.hero-cta}
-**Madhu Mausam Thapa** · Salt Lake City, UT · [Download PDF Resume](assets/Madhu-Resume.pdf) · F-1 CPT Eligible for Summer 2027
+**Madhu Mausam Thapa** · Salt Lake City, UT · F-1 CPT Eligible for Summer 2027
+
+[<i class="bi bi-file-earmark-pdf"></i> Download Resume (PDF)](assets/Madhu-Resume.pdf){.btn .btn-primary .btn-sm role="button" download=""}
 :::
 
 ::::: {.grid}

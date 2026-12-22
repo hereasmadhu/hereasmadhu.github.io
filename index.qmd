@@ -5,10 +5,10 @@ format:
   html:
     toc: false
 about:
-  template: jolla
+  template: trestles
   image: assets/profile.jpg
   image-shape: round
-  image-width: 13em
+  image-width: 15em
   links:
     - icon: file-earmark-pdf
       text: Resume
