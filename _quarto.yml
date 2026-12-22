@@ -3,6 +3,7 @@ project:
   output-dir: docs
 
 website:
+  draft-mode: gone
   title: "Madhu Mausam Thapa"
   description: "Transportation Engineering, Mobility AI & Computer Vision Portfolio"
   site-url: https://hereasmadhu.github.io
@@ -26,8 +27,8 @@ website:
             href: projects/data-bike.qmd
           - text: "Walkability Computer Vision"
             href: projects/complete-streets.qmd
-          - text: "Mechi Highway Design"
-            href: projects/mechi-highway.qmd
+          - text: "Highway Design in Nepal"
+            href: projects/nepalgunj-gulariya.qmd
       - text: "Publications"
         href: publications.qmd
       - text: "Resume"

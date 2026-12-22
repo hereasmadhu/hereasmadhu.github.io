@@ -4,7 +4,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Research and engineering work across infrastructure condition monitoring, computer vision, geospatial analytics and highway design.\n\n\n\n\n\n\n\n  \n    \n      \n    \n    \n      USDOT ACTS · for UDOT · Manuscript in preparation\n      Risk-Aware Sidewalk Inspection (USDOT ACTS R9)\n      Deciding where a costly vision model should look: an inertial ranking sets each location's prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      UDOT Report UT-26.02 · ITS America 2027\n      UDOT Data Bike: Trail Accessibility\n      A ~$2,500 camera-equipped e-bike and a YOLOv8 pipeline that screened 34 miles of Utah shared-use trails for defects and mapped them for UDOT maintenance review.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      Transportation Research Part A · Under review\n      AI-Derived Walkability & Transit Accessibility\n      A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.\n      Read the case study →\n    \n  \n\n  \n    \n      124 kmfour-lane highway, geometric & pavement design\n    \n    \n      National Consultant · Nepal · 2019–2023\n      Mechi Highway Geometric Design\n      Geometric and pavement design, traffic and axle-load surveys, and DPR/BOQ delivery for a strategic four-lane highway corridor in eastern Nepal.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      National Consultant · Nepal Department of Roads\n      Nepalgunj–Gulariya Highway (NH59) Design\n      Detailed survey, geometric and pavement design, and project report for a 20 km national highway section in the Terai of western Nepal, for the Department of Roads.\n      Read the case study →\n    \n  \n\n\nNo matching items"
+    "text": "Research and engineering work across infrastructure condition monitoring, computer vision, geospatial analytics and highway design.\n\n\n\n\n\n\n\n  \n    \n      \n    \n    \n      USDOT ACTS · for UDOT · Manuscript in preparation\n      Risk-Aware Sidewalk Inspection (USDOT ACTS R9)\n      Deciding where a costly vision model should look: an inertial ranking sets each location's prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      UDOT Report UT-26.02 · ITS America 2027\n      UDOT Data Bike: Trail Accessibility\n      A ~$2,500 camera-equipped e-bike and a YOLOv8 pipeline that screened 34 miles of Utah shared-use trails for defects and mapped them for UDOT maintenance review.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      Transportation Research Part A · Under review\n      AI-Derived Walkability & Transit Accessibility\n      A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      National Consultant · Nepal · 2019–2023\n      Highway Design in Nepal: Nepalgunj–Gulariya (NH59)\n      Four years as a highway design engineer in Nepal: survey, traffic study, geometric and pavement design, and DPRs for roads and bridges. Featured here: a 20 km four-lane upgrade of NH59 in the western Terai.\n      Read the case study →\n    \n  \n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
@@ -14,95 +14,39 @@
     "text": "Madhu Mausam Thapa · Salt Lake City, UT · F-1 CPT Eligible for Summer 2027\n Download Resume (PDF)\n\n\n\n\nEducation\nPh.D., Transportation & Highway Engineering\nUniversity of Utah\nJan. 2024 – Expected Dec. 2028 | GPA: 3.97/4.00\nCoursework: Data Mining, Managing Data for & with ML, Computer Vision, Deep Learning for Image Analysis, Operations Research for Systems, Analytics for Systems Management, Transportation Planning, Traffic Operations Analysis.\nB.E., Civil Engineering\nTribhuvan University (IOE), Pulchowk Campus\nSep. 2015 – Nov. 2019 | 75.81%\nMerit Scholarship.\n\n\nTechnical Skills\nAI, Computer Vision & Data Science\nPython PyTorch YOLOv8 Mask2Former RF-DETR DINOv2 Dask PuLP NumPyro R Sensor Fusion (LiDAR/IMU/GPS)\nTransportation, GIS & Engineering\nArcGIS QGIS VISSIM TransCAD AutoCAD Civil 3D SW Road Geometric Design ITS & Asset Management\n\n\n\n\nRelevant Experience\n\nGraduate Research Assistant — Transportation AI & Asset Management\nUniversity of Utah | Salt Lake City, UT | Apr. 2025 – Present\n\nUSDOT ACTS Project R9 (for UDOT): Formulated a risk-aware sidewalk inspection pipeline coupling gain-invariant 199 Hz IMU/GPS inertial ranking with calibrated Bayesian sequential verification (YOLOv8m, RF-DETR-M, DINOv2) across 55.4 km (4,413 locations), cutting detector calls by ~6x while reducing expected decision loss by 12–14%.\nUDOT Data Bike Accessibility Study (Report UT-26.02): Built a ~$2,500 instrumented e-bike (dual 4K GoPro video, 200 Hz accelerometer, 10 Hz GNSS) and a jerk-triggered YOLOv8 pipeline, pretrained on RDD2022 and fine-tuned for 10 trail defect and obstruction classes, across 34 miles of Utah trails; delivered the final report to UDOT and a Streamlit GIS dashboard for maintenance review.\nScalable Spatial Pipelines: Engineered large-scale geospatial and computer vision workflows using PyTorch, Mask2Former, YOLOv8, RF-DETR, and Dask to evaluate surface roughness, clear zones, and accessibility barriers.\n\n\n\n\nTransportation Research Intern\nWall Consultant Group | Salt Lake City, UT | Feb. 2025 – May 2025\n\nComplete Streets & Walkability Layer: Trained a corridor-stratified ordinal EfficientNet-B0 model with Bayesian GMRF spatial smoothing (NumPyro/NUTS) across 169,408 street-view images on 255 Salt Lake County routes (86.58% accuracy, 0.938 QWK, 81.7% flip reduction).\n\n\n\n\nGraduate Teaching Assistant\nUniversity of Utah | Salt Lake City, UT | Jan. 2024 – May 2025\n\nTeaching Assistant for undergraduate Transportation Engineering (CVEEN 3520; Spring 2024, Fall 2024, Spring 2025) and Probability & Statistics (CVEEN 2310; Fall 2024); completed International Teaching Assistant (ITA) training.\n\n\n\n\nCivil Engineer\nNational Consultant | Kathmandu, Nepal | Nov. 2019 – Dec. 2023\n\nMechi Highway Geometric Design: Led geometric and pavement design of a 124 km four-lane highway per DoR standards using AutoCAD Civil 3D and SW Roads; conducted traffic count and axle load surveys alongside hydrological and hazard mapping.\nFeasibility & Project Delivery: Executed pre-feasibility and feasibility studies for road alignments and bridges; prepared Detailed Project Reports (DPRs), rate analyses, Bills of Quantities (BOQs), EOIs, and technical bid documents.\n\n\n\n\nSelected Publications & Technical Reports\n\n\n\n  \n    \n      Conference Paper\n      Accepted\n    \n    \n      Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment\n    \n    Thapa, M. M., Luitel, S., Jensen, M., Azin, B., Rashidi, A., & Marković, N. (2027)\n    ITS America Conference & Expo 2027, Salt Lake City, UT (Apr. 12–15, 2027)\n       · Project page →\n    \n  \n\n  \n    \n      Journal Article\n      Under Review\n    \n    \n      Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning\n    \n    Thapa, M. M., Luitel, S., Rashidi, A., & Marković, N. (2026)\n    Transportation Research Part A: Policy and Practice\n       · Project page →\n    \n  \n\n  \n    \n      Technical Report\n      Published\n    \n    \n      Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data\n    \n    Thapa, M. M., Luitel, S., Marković, N., Rashidi, A., & Chamberlin, R. (2026)\n    Utah Department of Transportation, Technical Report UT-26.02\n       · Project page →\n    \n  \n\n\nNo matching items"
   },
   {
-    "objectID": "projects/nepalgunj-gulariya.html",
-    "href": "projects/nepalgunj-gulariya.html",
-    "title": "Nepalgunj–Gulariya Highway (NH59) Design",
+    "objectID": "projects/acts-r9.html",
+    "href": "projects/acts-r9.html",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
     "section": "",
-    "text": "A detailed engineering survey, road design and Detailed Project Report (DPR) for the Nepalgunj–Mainapokhar section of the Nepalgunj–Gulariya road (NH59), about 20 km across Banke and Bardiya districts. The work was done by National Consultant (Kathmandu) for the Department of Roads, Planning, Monitoring and Evaluation Unit.\nMy role: I carried out the road design, the traffic analysis, and the preparation of the project report.\n\n\n\nLocation map: the alignment (red) runs from Dhamboji Chowk in Nepalgunj northwest to Rajapur."
+    "text": "Status: manuscript in preparation (USDOT ACTS Project R9, Advancing Sidewalk Connectivity Through AI, with UDOT). With S. Luitel, A. Rashidi, Y. Sun and N. Marković."
   },
   {
-    "objectID": "projects/nepalgunj-gulariya.html#the-project",
-    "href": "projects/nepalgunj-gulariya.html#the-project",
-    "title": "Nepalgunj–Gulariya Highway (NH59) Design",
-    "section": "",
-    "text": "A detailed engineering survey, road design and Detailed Project Report (DPR) for the Nepalgunj–Mainapokhar section of the Nepalgunj–Gulariya road (NH59), about 20 km across Banke and Bardiya districts. The work was done by National Consultant (Kathmandu) for the Department of Roads, Planning, Monitoring and Evaluation Unit.\nMy role: I carried out the road design, the traffic analysis, and the preparation of the project report.\n\n\n\nLocation map: the alignment (red) runs from Dhamboji Chowk in Nepalgunj northwest to Rajapur."
-  },
-  {
-    "objectID": "projects/nepalgunj-gulariya.html#field-survey",
-    "href": "projects/nepalgunj-gulariya.html#field-survey",
-    "title": "Nepalgunj–Gulariya Highway (NH59) Design",
-    "section": "Field survey",
-    "text": "Field survey\nThe survey established benchmarks and intersection points, then ran traverse, longitudinal and cross-section surveys along the existing road, with hydrological studies for cross-drainage and material-source investigations.\n\n\n\n\n\n\nUrban section near Nepalgunj, where the design widens to a 17 m carriageway.\n\n\n\n\n\n\n\nTotal station on the rural, forested section.\n\n\n\n\n\n\n\nAn existing bridge crossing along the alignment."
-  },
-  {
-    "objectID": "projects/nepalgunj-gulariya.html#design-at-a-glance",
-    "href": "projects/nepalgunj-gulariya.html#design-at-a-glance",
-    "title": "Nepalgunj–Gulariya Highway (NH59) Design",
-    "section": "Design at a glance",
-    "text": "Design at a glance\n\n\n\n\n\n\n\nClassification\nClass II national highway, design speed 100 km/h\n\n\nRight of way\n30 m\n\n\nCarriageway\n17 m on urban sections, 7 m with 1.5 m shoulders on the rural section\n\n\nDesign traffic\n13,728 PCU over 20 years, 4 msa\n\n\nPavement\n50 mm asphalt concrete, 50 mm DBM, granular base and sub-base\n\n\nDrainage\n29 pipe culverts, 17 box culverts, precast U-drains\n\n\nEarthwork\nabout 262,000 m³ of embankment fill"
-  },
-  {
-    "objectID": "projects/nepalgunj-gulariya.html#deliverables",
-    "href": "projects/nepalgunj-gulariya.html#deliverables",
-    "title": "Nepalgunj–Gulariya Highway (NH59) Design",
-    "section": "Deliverables",
-    "text": "Deliverables\nDPR main report, cost estimate with rate analysis and bill of quantities, design drawings, drainage cards and DCP soil test results."
-  },
-  {
-    "objectID": "projects/complete-streets.html",
-    "href": "projects/complete-streets.html",
-    "title": "AI-Derived Walkability & Transit Accessibility",
-    "section": "",
-    "text": "Paper (under review): Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning, Transportation Research Part A."
-  },
-  {
-    "objectID": "projects/complete-streets.html#the-problem",
-    "href": "projects/complete-streets.html#the-problem",
-    "title": "AI-Derived Walkability & Transit Accessibility",
+    "objectID": "projects/acts-r9.html#the-problem",
+    "href": "projects/acts-r9.html#the-problem",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
     "section": "The problem",
-    "text": "The problem\nAccessibility measures usually count distance and connectivity. But a short walk along an exposed arterial is not the same as the same distance on a shaded, pedestrian-scaled street. This project adds what a pedestrian actually sees as a planning layer."
+    "text": "The problem\nAn instrumented bicycle can survey sidewalks that inspection vans can’t reach, but running an object detector on every video frame is expensive, and detector scores don’t always mean the same thing from one survey to the next. The question is where to spend a limited detector budget, and when the evidence is good enough to send a crew."
   },
   {
-    "objectID": "projects/complete-streets.html#the-approach",
-    "href": "projects/complete-streets.html#the-approach",
-    "title": "AI-Derived Walkability & Transit Accessibility",
+    "objectID": "projects/acts-r9.html#the-approach",
+    "href": "projects/acts-r9.html#the-approach",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
     "section": "The approach",
-    "text": "The approach\n\n\n\nFrom street-view panoramas to a citywide map: expert ordinal labels, an EfficientNet-B0 ordinal model, Bayesian (GMRF) spatial smoothing, and four walkability classes.\n\n\nThe score is built from six visible design elements: tree canopy, sky openness, motorization, building frontage, pedestrian space and land-use diversity. The model is evaluated with corridor-stratified splits so that near-duplicate frames from one street never leak between training and test."
+    "text": "The approach\n\n\n\nThe framework. A ride records video, gyroscope and GPS on one clock. Wheel-impact peaks rank candidate locations and set each one’s prior probability of a defect with zero detector calls. A dynamic program then decides, location by location, whether to query another frame (2 to 10 m ahead) or stop and refer or dismiss. An optional label-free calibration step shares the same budget.\n\n\nThe survey bike carries a forward GoPro HERO13 recording 4K video with 199 Hz motion data and 10 Hz GPS. Visual evidence comes from a YOLOv8m detector with four maintenance classes (crack, structural displacement, surface damage, obstruction), trained on RDD2022 plus local DataBike images."
   },
   {
-    "objectID": "projects/complete-streets.html#what-the-classes-look-like",
-    "href": "projects/complete-streets.html#what-the-classes-look-like",
-    "title": "AI-Derived Walkability & Transit Accessibility",
-    "section": "What the classes look like",
-    "text": "What the classes look like\n\n\n\nExample frames for each predicted class, from Poor (top) to Excellent (bottom)."
-  },
-  {
-    "objectID": "projects/complete-streets.html#results",
-    "href": "projects/complete-streets.html#results",
-    "title": "AI-Derived Walkability & Transit Accessibility",
+    "objectID": "projects/acts-r9.html#results",
+    "href": "projects/acts-r9.html#results",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
     "section": "Results",
-    "text": "Results\n\n\n\nPedestrian-environment quality across Salt Lake County municipalities.\n\n\n\nOn held-out corridors the model reached 86.58% accuracy and QWK 0.938, with 96.7% of errors in an adjacent class. It processed all 169,408 frames on 255 routes in 1.34 hours on a laptop GPU.\nBayesian smoothing cut corridor-level flip artifacts from 7.45 to 1.36 per corridor (81.7% fewer).\nThe map shows sharp differences: in Salt Lake City 47.0% of frames rate Good and 6.6% Excellent, while West Valley City has under 1% Excellent and about a quarter Poor.\nAgreement with the EPA National Walkability Index is only modest (Spearman ρ = 0.292), which is the point: the layer captures what block-group indices miss.\nIn a proof-of-concept screening of 57 transit stops, quality-adjusted 15-minute walksheds shrank by about 34% on average (17 to 52% by stop)."
+    "text": "Results\n\nOn 55.4 km of training corridors (4,413 gyroscope candidates, 291 labeled locations), about one detector call per location, 83% fewer than checking all six frames, cut decision loss by 13 to 19% compared with inertial screening alone.\nOn a separate test corridor, ranking accuracy held up (AUC 0.70 without and 0.74 with all frames), yet visual evidence made referrals worse. Most false referrals were benign control joints that the detector read as displacement.\nA class-aware calibration that needs no labels and spends just 50 detector calls from the same budget improved probability estimates and cut the largest planned-workload error from 21% to 6%."
   },
   {
-    "objectID": "projects/mechi-highway.html",
-    "href": "projects/mechi-highway.html",
-    "title": "Mechi Highway Geometric Design",
-    "section": "",
-    "text": "Served as a Civil Engineer at National Consultant (Kathmandu, Nepal) for the detailed engineering survey and design of the Mechi Highway, a 124 km four-lane strategic road corridor."
-  },
-  {
-    "objectID": "projects/mechi-highway.html#project-scope",
-    "href": "projects/mechi-highway.html#project-scope",
-    "title": "Mechi Highway Geometric Design",
-    "section": "",
-    "text": "Served as a Civil Engineer at National Consultant (Kathmandu, Nepal) for the detailed engineering survey and design of the Mechi Highway, a 124 km four-lane strategic road corridor."
-  },
-  {
-    "objectID": "projects/mechi-highway.html#key-responsibilities",
-    "href": "projects/mechi-highway.html#key-responsibilities",
-    "title": "Mechi Highway Geometric Design",
-    "section": "Key Responsibilities",
-    "text": "Key Responsibilities\n\nGeometric Design: Designed horizontal and vertical alignments using SW Roads and AutoCAD Civil 3D in accordance with Department of Roads (DoR) standards.\nPavement & Traffic Analysis: Conducted traffic volume counts and axle load surveys to inform structural pavement design for heavy commercial loading.\nHydrology & Hazard Mapping: Prepared locality, hydrological, and hazard maps to support drainage structures and slope-protection design.\n\n\n\n\n\n\n\nTipKey Deliverables\n\n\n\n\nDetailed Project Report (DPR)\nRate Analysis, Cost Estimates & Bills of Quantities (BOQ)\nTraffic Count & Axle Load Analysis"
+    "objectID": "projects/acts-r9.html#takeaway",
+    "href": "projects/acts-r9.html#takeaway",
+    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "section": "Takeaway",
+    "text": "Takeaway\nHigh detection accuracy is not the same as good inspection decisions. When a detector’s outputs shift meaning between surveys, an agency needs to judge it by the referrals and workload it produces, and to recalibrate it on each new survey."
   },
   {
     "objectID": "projects/data-bike.html",
@@ -161,39 +105,88 @@
     "text": "Takeaways for agencies\n\nVibration is a good trigger but not a classifier: defects, tactile paving and rail crossings all produce similar bumps, so the images are what tell them apart.\nRecording video, motion and location in one camera file removed the need for external loggers and syncing.\nOutputs are screening leads, not repair decisions. The dashboard keeps a person in the loop."
   },
   {
-    "objectID": "projects/acts-r9.html",
-    "href": "projects/acts-r9.html",
-    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "objectID": "projects/complete-streets.html",
+    "href": "projects/complete-streets.html",
+    "title": "AI-Derived Walkability & Transit Accessibility",
     "section": "",
-    "text": "Status: manuscript in preparation (USDOT ACTS Project R9, Advancing Sidewalk Connectivity Through AI, with UDOT). With S. Luitel, A. Rashidi, Y. Sun and N. Marković."
+    "text": "Paper (under review): Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning, Transportation Research Part A."
   },
   {
-    "objectID": "projects/acts-r9.html#the-problem",
-    "href": "projects/acts-r9.html#the-problem",
-    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "objectID": "projects/complete-streets.html#the-problem",
+    "href": "projects/complete-streets.html#the-problem",
+    "title": "AI-Derived Walkability & Transit Accessibility",
     "section": "The problem",
-    "text": "The problem\nAn instrumented bicycle can survey sidewalks that inspection vans can’t reach, but running an object detector on every video frame is expensive, and detector scores don’t always mean the same thing from one survey to the next. The question is where to spend a limited detector budget, and when the evidence is good enough to send a crew."
+    "text": "The problem\nAccessibility measures usually count distance and connectivity. But a short walk along an exposed arterial is not the same as the same distance on a shaded, pedestrian-scaled street. This project adds what a pedestrian actually sees as a planning layer."
   },
   {
-    "objectID": "projects/acts-r9.html#the-approach",
-    "href": "projects/acts-r9.html#the-approach",
-    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "objectID": "projects/complete-streets.html#the-approach",
+    "href": "projects/complete-streets.html#the-approach",
+    "title": "AI-Derived Walkability & Transit Accessibility",
     "section": "The approach",
-    "text": "The approach\n\n\n\nThe framework. A ride records video, gyroscope and GPS on one clock. Wheel-impact peaks rank candidate locations and set each one’s prior probability of a defect with zero detector calls. A dynamic program then decides, location by location, whether to query another frame (2 to 10 m ahead) or stop and refer or dismiss. An optional label-free calibration step shares the same budget.\n\n\nThe survey bike carries a forward GoPro HERO13 recording 4K video with 199 Hz motion data and 10 Hz GPS. Visual evidence comes from a YOLOv8m detector with four maintenance classes (crack, structural displacement, surface damage, obstruction), trained on RDD2022 plus local DataBike images."
+    "text": "The approach\n\n\n\nFrom street-view panoramas to a citywide map: expert ordinal labels, an EfficientNet-B0 ordinal model, Bayesian (GMRF) spatial smoothing, and four walkability classes.\n\n\nThe score is built from six visible design elements: tree canopy, sky openness, motorization, building frontage, pedestrian space and land-use diversity. The model is evaluated with corridor-stratified splits so that near-duplicate frames from one street never leak between training and test."
   },
   {
-    "objectID": "projects/acts-r9.html#results",
-    "href": "projects/acts-r9.html#results",
-    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
+    "objectID": "projects/complete-streets.html#what-the-classes-look-like",
+    "href": "projects/complete-streets.html#what-the-classes-look-like",
+    "title": "AI-Derived Walkability & Transit Accessibility",
+    "section": "What the classes look like",
+    "text": "What the classes look like\n\n\n\nExample frames for each predicted class, from Poor (top) to Excellent (bottom)."
+  },
+  {
+    "objectID": "projects/complete-streets.html#results",
+    "href": "projects/complete-streets.html#results",
+    "title": "AI-Derived Walkability & Transit Accessibility",
     "section": "Results",
-    "text": "Results\n\nOn 55.4 km of training corridors (4,413 gyroscope candidates, 291 labeled locations), about one detector call per location, 83% fewer than checking all six frames, cut decision loss by 13 to 19% compared with inertial screening alone.\nOn a separate test corridor, ranking accuracy held up (AUC 0.70 without and 0.74 with all frames), yet visual evidence made referrals worse. Most false referrals were benign control joints that the detector read as displacement.\nA class-aware calibration that needs no labels and spends just 50 detector calls from the same budget improved probability estimates and cut the largest planned-workload error from 21% to 6%."
+    "text": "Results\n\n\n\nPedestrian-environment quality across Salt Lake County municipalities.\n\n\n\nOn held-out corridors the model reached 86.58% accuracy and QWK 0.938, with 96.7% of errors in an adjacent class. It processed all 169,408 frames on 255 routes in 1.34 hours on a laptop GPU.\nBayesian smoothing cut corridor-level flip artifacts from 7.45 to 1.36 per corridor (81.7% fewer).\nThe map shows sharp differences: in Salt Lake City 47.0% of frames rate Good and 6.6% Excellent, while West Valley City has under 1% Excellent and about a quarter Poor.\nAgreement with the EPA National Walkability Index is only modest (Spearman ρ = 0.292), which is the point: the layer captures what block-group indices miss.\nIn a proof-of-concept screening of 57 transit stops, quality-adjusted 15-minute walksheds shrank by about 34% on average (17 to 52% by stop)."
   },
   {
-    "objectID": "projects/acts-r9.html#takeaway",
-    "href": "projects/acts-r9.html#takeaway",
-    "title": "Risk-Aware Sidewalk Inspection (USDOT ACTS R9)",
-    "section": "Takeaway",
-    "text": "Takeaway\nHigh detection accuracy is not the same as good inspection decisions. When a detector’s outputs shift meaning between surveys, an agency needs to judge it by the referrals and workload it produces, and to recalibrate it on each new survey."
+    "objectID": "projects/nepalgunj-gulariya.html",
+    "href": "projects/nepalgunj-gulariya.html",
+    "title": "Highway Design in Nepal: Nepalgunj–Gulariya (NH59)",
+    "section": "",
+    "text": "A detailed engineering survey, road design and Detailed Project Report (DPR) for the Nepalgunj–Mainapokhar section of the Nepalgunj–Gulariya road (NH59), a 20 km four-lane upgrade across Banke and Bardiya districts. The work was done by National Consultant (Kathmandu) for the Department of Roads, Planning, Monitoring and Evaluation Unit."
+  },
+  {
+    "objectID": "projects/nepalgunj-gulariya.html#the-project",
+    "href": "projects/nepalgunj-gulariya.html#the-project",
+    "title": "Highway Design in Nepal: Nepalgunj–Gulariya (NH59)",
+    "section": "",
+    "text": "A detailed engineering survey, road design and Detailed Project Report (DPR) for the Nepalgunj–Mainapokhar section of the Nepalgunj–Gulariya road (NH59), a 20 km four-lane upgrade across Banke and Bardiya districts. The work was done by National Consultant (Kathmandu) for the Department of Roads, Planning, Monitoring and Evaluation Unit."
+  },
+  {
+    "objectID": "projects/nepalgunj-gulariya.html#my-role",
+    "href": "projects/nepalgunj-gulariya.html#my-role",
+    "title": "Highway Design in Nepal: Nepalgunj–Gulariya (NH59)",
+    "section": "My role",
+    "text": "My role\nI worked on this project as a Highway Design Engineer at National Consultant. My work included:\n\nWalkover survey, selection of alignment alternatives, and oversight of the topographic survey\nTraffic study, pavement design and geometric design\nLocality, hazard, land-use and flood maps, and support for the hydrological and geotechnical reports\nDrawings for road components, cost and quantity estimates with rate analysis\nPreparation of the Detailed Project Report\n\n\n\n\nLocation map: the alignment (red) runs from Dhamboji Chowk in Nepalgunj northwest to Rajapur."
+  },
+  {
+    "objectID": "projects/nepalgunj-gulariya.html#field-survey",
+    "href": "projects/nepalgunj-gulariya.html#field-survey",
+    "title": "Highway Design in Nepal: Nepalgunj–Gulariya (NH59)",
+    "section": "Field survey",
+    "text": "Field survey\nThe survey established benchmarks and intersection points, then ran traverse, longitudinal and cross-section surveys along the existing road, with hydrological studies for cross-drainage and material-source investigations.\n\n\n\n\n\n\nUrban section near Nepalgunj, where the design widens to a 17 m carriageway.\n\n\n\n\n\n\n\nTotal station on the rural, forested section.\n\n\n\n\n\n\n\nAn existing bridge crossing along the alignment."
+  },
+  {
+    "objectID": "projects/nepalgunj-gulariya.html#design-at-a-glance",
+    "href": "projects/nepalgunj-gulariya.html#design-at-a-glance",
+    "title": "Highway Design in Nepal: Nepalgunj–Gulariya (NH59)",
+    "section": "Design at a glance",
+    "text": "Design at a glance\n\n\n\n\n\n\n\nClassification\nClass II national highway, design speed 100 km/h after upgrade\n\n\nRight of way\n30 m\n\n\nCarriageway\n17 m on urban sections, 7 m with 1.5 m shoulders on the rural section\n\n\nDesign traffic\n13,728 PCU over 20 years, 4 msa\n\n\nPavement\n50 mm asphalt concrete, 50 mm DBM, granular base and sub-base\n\n\nDrainage\n29 pipe culverts, 17 box culverts, precast U-drains\n\n\nEarthwork\nabout 262,000 m³ of embankment fill"
+  },
+  {
+    "objectID": "projects/nepalgunj-gulariya.html#deliverables",
+    "href": "projects/nepalgunj-gulariya.html#deliverables",
+    "title": "Highway Design in Nepal: Nepalgunj–Gulariya (NH59)",
+    "section": "Deliverables",
+    "text": "Deliverables\nDPR main report, cost estimate with rate analysis and bill of quantities, design drawings, drainage cards and DCP soil test results."
+  },
+  {
+    "objectID": "projects/nepalgunj-gulariya.html#other-projects-at-national-consultant",
+    "href": "projects/nepalgunj-gulariya.html#other-projects-at-national-consultant",
+    "title": "Highway Design in Nepal: Nepalgunj–Gulariya (NH59)",
+    "section": "Other projects at National Consultant",
+    "text": "Other projects at National Consultant\nFrom 2019 to 2023 I did similar survey, design and DPR work on other road and bridge projects in Nepal, including:\n\nMechi Highway, Chihanedanda–Phikkal–Ilam–Phidim section (124 km): detailed engineering survey, detailed design and DPR for upgrading, Ilam and Panchthar\nMidhill Highway, Sundarbajaar–Kirinche section (11 km): detailed engineering survey, road design and report preparation, Lamjung\nUdaypur Gaighat–Rasuwaghat–Simpani–Muldanda–Pandhare–Salpa–Silichung Road (61.6 km): detailed engineering survey, DCP testing, road design and DPR\nBridges (Contract BB-DSD-159-076/77-07): feasibility study, detailed survey, soil investigation, hydrological analysis and detailed design\n\nAlongside project work I prepared EOIs, technical proposals, bid documents and BOQs."
   },
   {
     "objectID": "publications.html",
@@ -214,7 +207,7 @@
     "href": "index.html#selected-work",
     "title": "Madhu Mausam Thapa",
     "section": "Selected work",
-    "text": "Selected work\n\n\n\n  \n    \n      \n    \n    \n      USDOT ACTS · for UDOT · Manuscript in preparation\n      Risk-Aware Sidewalk Inspection (USDOT ACTS R9)\n      Deciding where a costly vision model should look: an inertial ranking sets each location's prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      UDOT Report UT-26.02 · ITS America 2027\n      UDOT Data Bike: Trail Accessibility\n      A ~$2,500 camera-equipped e-bike and a YOLOv8 pipeline that screened 34 miles of Utah shared-use trails for defects and mapped them for UDOT maintenance review.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      Transportation Research Part A · Under review\n      AI-Derived Walkability & Transit Accessibility\n      A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.\n      Read the case study →\n    \n  \n\n  \n    \n      124 kmfour-lane highway, geometric & pavement design\n    \n    \n      National Consultant · Nepal · 2019–2023\n      Mechi Highway Geometric Design\n      Geometric and pavement design, traffic and axle-load surveys, and DPR/BOQ delivery for a strategic four-lane highway corridor in eastern Nepal.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      National Consultant · Nepal Department of Roads\n      Nepalgunj–Gulariya Highway (NH59) Design\n      Detailed survey, geometric and pavement design, and project report for a 20 km national highway section in the Terai of western Nepal, for the Department of Roads.\n      Read the case study →\n    \n  \n\n\nNo matching items"
+    "text": "Selected work\n\n\n\n  \n    \n      \n    \n    \n      USDOT ACTS · for UDOT · Manuscript in preparation\n      Risk-Aware Sidewalk Inspection (USDOT ACTS R9)\n      Deciding where a costly vision model should look: an inertial ranking sets each location's prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      UDOT Report UT-26.02 · ITS America 2027\n      UDOT Data Bike: Trail Accessibility\n      A ~$2,500 camera-equipped e-bike and a YOLOv8 pipeline that screened 34 miles of Utah shared-use trails for defects and mapped them for UDOT maintenance review.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      Transportation Research Part A · Under review\n      AI-Derived Walkability & Transit Accessibility\n      A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.\n      Read the case study →\n    \n  \n\n  \n    \n      \n    \n    \n      National Consultant · Nepal · 2019–2023\n      Highway Design in Nepal: Nepalgunj–Gulariya (NH59)\n      Four years as a highway design engineer in Nepal: survey, traffic study, geometric and pavement design, and DPRs for roads and bridges. Featured here: a 20 km four-lane upgrade of NH59 in the western Terai.\n      Read the case study →\n    \n  \n\n\nNo matching items"
   },
   {
     "objectID": "index.html#news",

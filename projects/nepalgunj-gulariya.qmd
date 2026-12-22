@@ -1,19 +1,27 @@
 ---
-title: "Nepalgunj–Gulariya Highway (NH59) Design"
+title: "Highway Design in Nepal: Nepalgunj–Gulariya (NH59)"
 subtitle: "Detailed Engineering Survey, Design and DPR, Banke–Bardiya, Nepal"
-order: 5
+order: 4
 categories: [Highway Design, Field Survey, DPR, Nepal]
-description: "Detailed survey, geometric and pavement design, and project report for a 20 km national highway section in the Terai of western Nepal, for the Department of Roads."
-meta: "National Consultant · Nepal Department of Roads"
+description: "Four years as a highway design engineer in Nepal: survey, traffic study, geometric and pavement design, and DPRs for roads and bridges. Featured here: a 20 km four-lane upgrade of NH59 in the western Terai."
+meta: "National Consultant · Nepal · 2019–2023"
 image: "../assets/img/nepalgunj/thumb.jpg"
 image-alt: "Total station set up beside the highway during the alignment survey"
 ---
 
 ## The project
 
-A detailed engineering survey, road design and Detailed Project Report (DPR) for the **Nepalgunj–Mainapokhar section of the Nepalgunj–Gulariya road (NH59)**, about **20 km** across Banke and Bardiya districts. The work was done by National Consultant (Kathmandu) for the Department of Roads, Planning, Monitoring and Evaluation Unit.
+A detailed engineering survey, road design and Detailed Project Report (DPR) for the **Nepalgunj–Mainapokhar section of the Nepalgunj–Gulariya road (NH59)**, a **20 km** four-lane upgrade across Banke and Bardiya districts. The work was done by National Consultant (Kathmandu) for the Department of Roads, Planning, Monitoring and Evaluation Unit.
 
-**My role:** I carried out the road design, the traffic analysis, and the preparation of the project report.
+## My role
+
+I worked on this project as a Highway Design Engineer at National Consultant. My work included:
+
+- Walkover survey, selection of alignment alternatives, and oversight of the topographic survey
+- Traffic study, pavement design and geometric design
+- Locality, hazard, land-use and flood maps, and support for the hydrological and geotechnical reports
+- Drawings for road components, cost and quantity estimates with rate analysis
+- Preparation of the Detailed Project Report
 
 ![Location map: the alignment (red) runs from Dhamboji Chowk in Nepalgunj northwest to Rajapur.](../assets/img/nepalgunj/location-map.jpg){fig-alt="Map of the highway alignment between Nepalgunj and Rajapur"}
 
@@ -33,7 +41,7 @@ The survey established benchmarks and intersection points, then ran traverse, lo
 
 | | |
 |---|---|
-| Classification | Class II national highway, design speed 100 km/h |
+| Classification | Class II national highway, design speed 100 km/h after upgrade |
 | Right of way | 30 m |
 | Carriageway | 17 m on urban sections, 7 m with 1.5 m shoulders on the rural section |
 | Design traffic | 13,728 PCU over 20 years, 4 msa |
@@ -44,3 +52,14 @@ The survey established benchmarks and intersection points, then ran traverse, lo
 ## Deliverables
 
 DPR main report, cost estimate with rate analysis and bill of quantities, design drawings, drainage cards and DCP soil test results.
+
+## Other projects at National Consultant
+
+From 2019 to 2023 I did similar survey, design and DPR work on other road and bridge projects in Nepal, including:
+
+- **Mechi Highway, Chihanedanda–Phikkal–Ilam–Phidim section (124 km):** detailed engineering survey, detailed design and DPR for upgrading, Ilam and Panchthar
+- **Midhill Highway, Sundarbajaar–Kirinche section (11 km):** detailed engineering survey, road design and report preparation, Lamjung
+- **Udaypur Gaighat–Rasuwaghat–Simpani–Muldanda–Pandhare–Salpa–Silichung Road (61.6 km):** detailed engineering survey, DCP testing, road design and DPR
+- **Bridges (Contract BB-DSD-159-076/77-07):** feasibility study, detailed survey, soil investigation, hydrological analysis and detailed design
+
+Alongside project work I prepared EOIs, technical proposals, bid documents and BOQs.

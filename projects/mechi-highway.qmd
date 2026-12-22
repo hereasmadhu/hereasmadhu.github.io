@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mechi Highway Geometric Design"
 subtitle: "Detailed Design of 124 KM Four-Lane Infrastructure"
 order: 4
