@@ -1,17 +1,17 @@
 {
   "listingMap": {
-    "publications.qmd": [
-      "data/publications.yml"
-    ],
-    "projects.qmd": [
-      "projects/*.qmd"
-    ],
     "index.qmd": [
       "projects/*.qmd",
       "data/news.yml"
     ],
     "about.qmd": [
       "data/publications.yml"
+    ],
+    "publications.qmd": [
+      "data/publications.yml"
+    ],
+    "projects.qmd": [
+      "projects/*.qmd"
     ]
   }
 }

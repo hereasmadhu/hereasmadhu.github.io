@@ -7,7 +7,7 @@ listing:
   contents: "projects/*.qmd"
   type: grid
   grid-columns: 2
-  categories: true
+  categories: false
   sort: "order"
   fields: [title, subtitle, categories, description]
 ---

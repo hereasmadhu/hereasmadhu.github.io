@@ -12,7 +12,5 @@ listing:
   filter-ui: false
 ---
 
-Peer-reviewed papers, conference presentations, and agency technical reports. Entries are generated from `data/publications.yml`.
-
 ::: {#pub-list}
 :::

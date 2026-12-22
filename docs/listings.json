@@ -1,9 +1,5 @@
 [
   {
-    "listing": "/about.html",
-    "items": []
-  },
-  {
     "listing": "/projects.html",
     "items": [
       "/projects/acts-r9.html",
@@ -13,7 +9,7 @@
     ]
   },
   {
-    "listing": "/publications.html",
+    "listing": "/about.html",
     "items": []
   },
   {
@@ -24,5 +20,9 @@
       "/projects/complete-streets.html",
       "/projects/mechi-highway.html"
     ]
+  },
+  {
+    "listing": "/publications.html",
+    "items": []
   }
 ]
