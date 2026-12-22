@@ -5,11 +5,8 @@ format:
     toc: false
 listing:
   contents: "projects/*.qmd"
-  type: grid
-  grid-columns: 2
-  categories: false
+  template: _templates/projects.ejs
   sort: "order"
-  fields: [title, subtitle, categories, description]
 ---
 
-Explore research and engineering projects across **Active Asset Management**, **Computer Vision**, **Geospatial Analytics**, and **Highway Design**.
+Research and engineering work across infrastructure condition monitoring, computer vision, geospatial analytics and highway design.

@@ -1,0 +1,19 @@
+```{=html}
+<ul class="work-list">
+<% for (const item of items) { %>
+  <li class="work-item" <%= metadataAttrs(item) %>>
+    <% if (item.image) { %>
+      <a class="work-thumb" href="<%- item.path %>"><img src="<%- item.image %>" alt="<%= item['image-alt'] || item.title %>" loading="lazy"></a>
+    <% } else { %>
+      <a class="work-thumb stat" href="<%- item.path %>"><span class="big"><%= item.stat %></span><span class="small"><%= item['stat-label'] %></span></a>
+    <% } %>
+    <div>
+      <% if (item.meta) { %><div class="work-meta"><%= item.meta %></div><% } %>
+      <h3 class="work-title"><a href="<%- item.path %>"><%= item.title %></a></h3>
+      <p class="work-desc"><%= item.description %></p>
+      <a class="work-more" href="<%- item.path %>">Read the case study →</a>
+    </div>
+  </li>
+<% } %>
+</ul>
+```

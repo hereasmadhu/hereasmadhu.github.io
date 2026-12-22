@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-8b4baf804e461d9b72633f0de59a0cac.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06e4ddb9a6ac4c6ddf17f4027e7ecefa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3b908055d877a8da6b8643ef8024c6ba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,9 +80,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-subtitle','listing-categories','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-format','listing-language','listing-title','listing-subtitle','listing-order','listing-categories','listing-description','listing-meta','listing-image','listing-image-alt','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-stat','listing-stat-label',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-language","listing-title","listing-subtitle","listing-order","listing-categories","listing-description","listing-meta","listing-image","listing-image-alt","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-stat","listing-stat-label"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -134,10 +134,14 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Projects – Madhu Mausam Thapa">
 <meta property="og:description" content="Transportation Engineering, Mobility AI &amp; Computer Vision Portfolio">
+<meta property="og:image" content="https://hereasmadhu.github.io/assets/img/acts-r9/thumb.jpg">
 <meta property="og:site_name" content="Madhu Mausam Thapa">
+<meta property="og:image:alt" content="Diagram of the budgeted sidewalk inspection framework">
 <meta name="twitter:title" content="Projects – Madhu Mausam Thapa">
 <meta name="twitter:description" content="Transportation Engineering, Mobility AI &amp; Computer Vision Portfolio">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://hereasmadhu.github.io/assets/img/acts-r9/thumb.jpg">
+<meta name="twitter:image:alt" content="Diagram of the budgeted sidewalk inspection framework">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -244,122 +248,75 @@ window.Quarto = {
 </header>
 
 
-<p>Explore research and engineering projects across <strong>Active Asset Management</strong>, <strong>Computer Vision</strong>, <strong>Geospatial Analytics</strong>, and <strong>Highway Design</strong>.</p>
+<p>Research and engineering work across infrastructure condition monitoring, computer vision, geospatial analytics and highway design.</p>
 
 
 
 
-<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
-<div class="list grid quarto-listing-cols-2">
-<div class="g-col-1" data-index="0" data-categories="VVNET1QlMjBBQ1RTJTIwUjklMkNBY3RpdmUlMjBBc3NldCUyME1hbmFnZW1lbnQlMkNCYXllc2lhbiUyMERQJTJDQ29tcHV0ZXIlMjBWaXNpb24=" data-listing-file-modified-sort="1797464380000" data-listing-reading-time-sort="1" data-listing-word-count-sort="194">
-<a href="./projects/acts-r9.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Risk-Aware Sidewalk Inspection (USDOT ACTS R9)
-</h5>
-<div class="card-subtitle listing-subtitle">
-Inertial Priors &amp; Calibrated Bayesian Sequential Verification
-</div>
-<div class="listing-categories">
+<div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
+<ul class="work-list">
 
-<div class="listing-category" onclick="window.quartoListingCategory('VVNET1QlMjBBQ1RTJTIwUjk='); return false;">USDOT ACTS R9</div>
+  <li class="work-item" data-index="0" data-categories="VVNET1QlMjBBQ1RTJTIwUjklMkNCYXllc2lhbiUyMERlY2lzaW9uLU1ha2luZyUyQ0R5bmFtaWMlMjBQcm9ncmFtbWluZyUyQ0NvbXB1dGVyJTIwVmlzaW9u" data-listing-file-modified-sort="1797905678000" data-listing-reading-time-sort="2" data-listing-word-count-sort="345">
+    
+      <a class="work-thumb" href="./projects/acts-r9.html"><img src="./assets/img/acts-r9/thumb.jpg" alt="Diagram of the budgeted sidewalk inspection framework" loading="lazy"></a>
+    
+    <div>
+      <div class="work-meta">USDOT ACTS · for UDOT · Manuscript in preparation</div>
+      <h3 class="work-title anchored"><a href="./projects/acts-r9.html">Risk-Aware Sidewalk Inspection (USDOT ACTS R9)</a></h3>
+      <p class="work-desc">Deciding where a costly vision model should look: an inertial ranking sets each location's prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.</p>
+      <a class="work-more" href="./projects/acts-r9.html">Read the case study →</a>
+    </div>
+  </li>
 
-<div class="listing-category" onclick="window.quartoListingCategory('QWN0aXZlJTIwQXNzZXQlMjBNYW5hZ2VtZW50'); return false;">Active Asset Management</div>
+  <li class="work-item" data-index="1" data-categories="VURPVCUyQ0NvbXB1dGVyJTIwVmlzaW9uJTJDWU9MT3Y4JTJDTXVsdGltb2RhbCUyMFNlbnNvcnMlMkNTdHJlYW1saXQ=" data-listing-file-modified-sort="1797904968000" data-listing-reading-time-sort="3" data-listing-word-count-sort="545">
+    
+      <a class="work-thumb" href="./projects/data-bike.html"><img src="./assets/img/data-bike/thumb.jpg" alt="The instrumented Data Bike with front and rear cameras" loading="lazy"></a>
+    
+    <div>
+      <div class="work-meta">UDOT Report UT-26.02 · ITS America 2027</div>
+      <h3 class="work-title anchored"><a href="./projects/data-bike.html">UDOT Data Bike: Trail Accessibility</a></h3>
+      <p class="work-desc">A ~$2,500 camera-equipped e-bike and a YOLOv8 pipeline that screened 34 miles of Utah shared-use trails for defects and mapped them for UDOT maintenance review.</p>
+      <a class="work-more" href="./projects/data-bike.html">Read the case study →</a>
+    </div>
+  </li>
 
-<div class="listing-category" onclick="window.quartoListingCategory('QmF5ZXNpYW4lMjBEUA=='); return false;">Bayesian DP</div>
+  <li class="work-item" data-index="2" data-categories="RGVlcCUyMExlYXJuaW5nJTJDQmF5ZXNpYW4lMjBTbW9vdGhpbmclMkNTdHJlZXQlMjBWaWV3JTIwSW1hZ2VyeSUyQ1RyYW5zaXQlMjBQbGFubmluZw==" data-listing-file-modified-sort="1797904968000" data-listing-reading-time-sort="2" data-listing-word-count-sort="302">
+    
+      <a class="work-thumb" href="./projects/complete-streets.html"><img src="./assets/img/complete-streets/thumb.jpg" alt="Map of Salt Lake County streets colored by pedestrian-environment quality" loading="lazy"></a>
+    
+    <div>
+      <div class="work-meta">Transportation Research Part A · Under review</div>
+      <h3 class="work-title anchored"><a href="./projects/complete-streets.html">AI-Derived Walkability &amp; Transit Accessibility</a></h3>
+      <p class="work-desc">A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.</p>
+      <a class="work-more" href="./projects/complete-streets.html">Read the case study →</a>
+    </div>
+  </li>
 
-<div class="listing-category" onclick="window.quartoListingCategory('Q29tcHV0ZXIlMjBWaXNpb24='); return false;">Computer Vision</div>
+  <li class="work-item" data-index="3" data-categories="Q2l2aWwlMjBFbmdpbmVlcmluZyUyQ0F1dG9DQUQlMjBDaXZpbCUyMDNEJTJDSGlnaHdheSUyMERlc2lnbg==" data-listing-file-modified-sort="1797903768000" data-listing-reading-time-sort="1" data-listing-word-count-sort="112">
+    
+      <a class="work-thumb stat" href="./projects/mechi-highway.html"><span class="big">124 km</span><span class="small">four-lane highway, geometric &amp; pavement design</span></a>
+    
+    <div>
+      <div class="work-meta">National Consultant · Nepal · 2019–2023</div>
+      <h3 class="work-title anchored"><a href="./projects/mechi-highway.html">Mechi Highway Geometric Design</a></h3>
+      <p class="work-desc">Geometric and pavement design, traffic and axle-load surveys, and DPR/BOQ delivery for a strategic four-lane highway corridor in eastern Nepal.</p>
+      <a class="work-more" href="./projects/mechi-highway.html">Read the case study →</a>
+    </div>
+  </li>
 
-</div>
-<div class="card-text listing-description delink">
-<p>Active USDOT/UDOT research coupling 199 Hz IMU/GPS ranking with calibrated sequential vision verification under detector budgets.</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="VURPVCUyQ0NvbXB1dGVyJTIwVmlzaW9uJTJDWU9MT3Y4JTJDTXVsdGltb2RhbCUyMFNlbnNvcnMlMkNTdHJlYW1saXQ=" data-listing-file-modified-sort="1797464380000" data-listing-reading-time-sort="2" data-listing-word-count-sort="230">
-<a href="./projects/data-bike.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-UDOT Data Bike: Trail Accessibility
-</h5>
-<div class="card-subtitle listing-subtitle">
-Low-Cost Multimodal Sensing &amp; YOLOv8 Defect Mapping (Report UT-26.02)
-</div>
-<div class="listing-categories">
+  <li class="work-item" data-index="4" data-categories="SGlnaHdheSUyMERlc2lnbiUyQ0ZpZWxkJTIwU3VydmV5JTJDRFBSJTJDTmVwYWw=" data-listing-file-modified-sort="1797905680000" data-listing-reading-time-sort="2" data-listing-word-count-sort="271">
+    
+      <a class="work-thumb" href="./projects/nepalgunj-gulariya.html"><img src="./assets/img/nepalgunj/thumb.jpg" alt="Total station set up beside the highway during the alignment survey" loading="lazy"></a>
+    
+    <div>
+      <div class="work-meta">National Consultant · Nepal Department of Roads</div>
+      <h3 class="work-title anchored"><a href="./projects/nepalgunj-gulariya.html">Nepalgunj–Gulariya Highway (NH59) Design</a></h3>
+      <p class="work-desc">Detailed survey, geometric and pavement design, and project report for a 20 km national highway section in the Terai of western Nepal, for the Department of Roads.</p>
+      <a class="work-more" href="./projects/nepalgunj-gulariya.html">Read the case study →</a>
+    </div>
+  </li>
 
-<div class="listing-category" onclick="window.quartoListingCategory('VURPVA=='); return false;">UDOT</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q29tcHV0ZXIlMjBWaXNpb24='); return false;">Computer Vision</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('WU9MT3Y4'); return false;">YOLOv8</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TXVsdGltb2RhbCUyMFNlbnNvcnM='); return false;">Multimodal Sensors</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U3RyZWFtbGl0'); return false;">Streamlit</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>UDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails.</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="RGVlcCUyMExlYXJuaW5nJTJDQmF5ZXNpYW4lMjBTbW9vdGhpbmclMkNTdHJlZXQlMjBWaWV3JTIwSW1hZ2VyeSUyQ1RyYW5zaXQlMjBQbGFubmluZw==" data-listing-file-modified-sort="1797464380000" data-listing-reading-time-sort="1" data-listing-word-count-sort="183">
-<a href="./projects/complete-streets.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-AI-Driven Walkability &amp; Transit Accessibility
-</h5>
-<div class="card-subtitle listing-subtitle">
-Ordinal Deep Learning &amp; Bayesian Spatial Smoothing (TR Part A Under Review)
-</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGVlcCUyMExlYXJuaW5n'); return false;">Deep Learning</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QmF5ZXNpYW4lMjBTbW9vdGhpbmc='); return false;">Bayesian Smoothing</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U3RyZWV0JTIwVmlldyUyMEltYWdlcnk='); return false;">Street View Imagery</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VHJhbnNpdCUyMFBsYW5uaW5n'); return false;">Transit Planning</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>Scored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds.</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="Q2l2aWwlMjBFbmdpbmVlcmluZyUyQ0F1dG9DQUQlMjBDaXZpbCUyMDNEJTJDSGlnaHdheSUyMERlc2lnbg==" data-listing-file-modified-sort="1797464380000" data-listing-reading-time-sort="1" data-listing-word-count-sort="112">
-<a href="./projects/mechi-highway.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Mechi Highway Geometric Design
-</h5>
-<div class="card-subtitle listing-subtitle">
-Detailed Design of 124 KM Four-Lane Infrastructure
-</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q2l2aWwlMjBFbmdpbmVlcmluZw=='); return false;">Civil Engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXV0b0NBRCUyMENpdmlsJTIwM0Q='); return false;">AutoCAD Civil 3D</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SGlnaHdheSUyMERlc2lnbg=='); return false;">Highway Design</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>Led geometric and pavement design, traffic &amp; axle load surveys, hydrological mapping, and DPR/BOQ delivery for a 124 km four-lane highway.</p>
-</div>
-</div>
-</div></a>
-</div>
-</div>
+</ul>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

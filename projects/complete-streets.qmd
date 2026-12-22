@@ -1,26 +1,38 @@
 ---
-title: "AI-Driven Walkability & Transit Accessibility"
-subtitle: "Ordinal Deep Learning & Bayesian Spatial Smoothing (TR Part A Under Review)"
+title: "AI-Derived Walkability & Transit Accessibility"
+subtitle: "Ordinal Deep Learning & Bayesian Spatial Smoothing (TR Part A, under review)"
 order: 3
 categories: [Deep Learning, Bayesian Smoothing, Street View Imagery, Transit Planning]
-description: "Scored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds."
+description: "A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning."
+meta: "Transportation Research Part A · Under review"
+image: "../assets/img/complete-streets/thumb.jpg"
+image-alt: "Map of Salt Lake County streets colored by pedestrian-environment quality"
 ---
 
-::: {.callout-note}
-## Publication Status: Under Review (*Transportation Research Part A*)
-*Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning* — Developed with **Wall Consultant Group** and supported by a **USDOT SBIR** grant.
+::: {.callout-note appearance="minimal"}
+**Paper (under review):** *Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning*, Transportation Research Part A.
 :::
 
-## Overview
+## The problem
 
-Conventional walkability and transit-accessibility metrics measure network distance while ignoring the visual quality of the walking environment. This project builds a **corridor-level pedestrian-environment quality layer** across **169,408 street-view images** spanning **255 routes** in Salt Lake County, translating frame-level imagery into spatially coherent quality profiles (*Poor, Average, Good, Excellent*).
+Accessibility measures usually count distance and connectivity. But a short walk along an exposed arterial is not the same as the same distance on a shaded, pedestrian-scaled street. This project adds what a pedestrian actually sees as a planning layer.
 
-## Ordinal & Bayesian Spatial Pipeline
+## The approach
 
-![](../assets/diagrams/complete-streets-pipeline.svg){.svg-pipeline fig-alt="Walkability pipeline: street-view corpus, ordinal EfficientNet, Bayesian GMRF smoothing, planning layers"}
+![From street-view panoramas to a citywide map: expert ordinal labels, an EfficientNet-B0 ordinal model, Bayesian (GMRF) spatial smoothing, and four walkability classes.](../assets/img/complete-streets/overview.jpg){fig-alt="Six-step diagram from street view input to citywide walkability map"}
 
-## Key Findings
+The score is built from six visible design elements: tree canopy, sky openness, motorization, building frontage, pedestrian space and land-use diversity. The model is evaluated with corridor-stratified splits so that near-duplicate frames from one street never leak between training and test.
 
-* **Leakage-Free Ordinal Accuracy:** Under strict corridor-stratified evaluation, EfficientNet-B0 (4.01M parameters, 28.4 ms/frame) achieved **86.58% accuracy**, **0.9382 QWK** (95% CI [0.920, 0.954]), and **MAE 0.139**, with 96.7% of errors confined to adjacent tiers.
-* **Spatial Regularization:** First-order Gaussian Markov Random Field (GMRF) smoothing via NUTS reduced erratic corridor flip artifacts from 7.45 to 1.36 per corridor (**81.7% reduction**).
-* **Planning & Transit Impact:** Captures streetscape disparities missed by block-group indices (Spearman $\rho = 0.292$ vs. EPA NWI) and reduces modeled 15-minute transit walksheds by **34.1% on average** (17.1–51.9%) across 57 qualifying stops.
+## What the classes look like
+
+![Example frames for each predicted class, from Poor (top) to Excellent (bottom).](../assets/img/complete-streets/examples.jpg){fig-alt="Grid of street view frames grouped as Poor, Average, Good and Excellent"}
+
+## Results
+
+![Pedestrian-environment quality across Salt Lake County municipalities.](../assets/img/complete-streets/county-map.jpg){fig-alt="Map of Salt Lake County streets colored by quality class"}
+
+- On held-out corridors the model reached **86.58% accuracy** and **QWK 0.938**, with 96.7% of errors in an adjacent class. It processed all **169,408** frames on **255 routes** in 1.34 hours on a laptop GPU.
+- Bayesian smoothing cut corridor-level flip artifacts from 7.45 to 1.36 per corridor (**81.7% fewer**).
+- The map shows sharp differences: in Salt Lake City 47.0% of frames rate Good and 6.6% Excellent, while West Valley City has under 1% Excellent and about a quarter Poor.
+- Agreement with the EPA National Walkability Index is only modest (Spearman ρ = 0.292), which is the point: the layer captures what block-group indices miss.
+- In a proof-of-concept screening of 57 transit stops, quality-adjusted 15-minute walksheds shrank by about **34%** on average (17 to 52% by stop).

@@ -1,16 +1,17 @@
 [
   {
-    "listing": "/about.html",
-    "items": []
-  },
-  {
     "listing": "/projects.html",
     "items": [
       "/projects/acts-r9.html",
       "/projects/data-bike.html",
       "/projects/complete-streets.html",
-      "/projects/mechi-highway.html"
+      "/projects/mechi-highway.html",
+      "/projects/nepalgunj-gulariya.html"
     ]
+  },
+  {
+    "listing": "/about.html",
+    "items": []
   },
   {
     "listing": "/publications.html",
@@ -22,7 +23,8 @@
       "/projects/acts-r9.html",
       "/projects/data-bike.html",
       "/projects/complete-streets.html",
-      "/projects/mechi-highway.html"
+      "/projects/mechi-highway.html",
+      "/projects/nepalgunj-gulariya.html"
     ]
   }
 ]

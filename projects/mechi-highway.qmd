@@ -3,7 +3,10 @@ title: "Mechi Highway Geometric Design"
 subtitle: "Detailed Design of 124 KM Four-Lane Infrastructure"
 order: 4
 categories: [Civil Engineering, AutoCAD Civil 3D, Highway Design]
-description: "Led geometric and pavement design, traffic & axle load surveys, hydrological mapping, and DPR/BOQ delivery for a 124 km four-lane highway."
+description: "Geometric and pavement design, traffic and axle-load surveys, and DPR/BOQ delivery for a strategic four-lane highway corridor in eastern Nepal."
+meta: "National Consultant · Nepal · 2019–2023"
+stat: "124 km"
+stat-label: "four-lane highway, geometric & pavement design"
 ---
 
 ## Project Scope

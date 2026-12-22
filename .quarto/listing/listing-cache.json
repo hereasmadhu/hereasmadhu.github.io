@@ -3,15 +3,15 @@
     "publications.qmd": [
       "data/publications.yml"
     ],
-    "projects.qmd": [
-      "projects/*.qmd"
+    "about.qmd": [
+      "data/publications.yml"
     ],
     "index.qmd": [
       "projects/*.qmd",
       "data/news.yml"
     ],
-    "about.qmd": [
-      "data/publications.yml"
+    "projects.qmd": [
+      "projects/*.qmd"
     ]
   }
 }

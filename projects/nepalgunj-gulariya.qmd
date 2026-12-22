@@ -1,0 +1,46 @@
+---
+title: "Nepalgunj–Gulariya Highway (NH59) Design"
+subtitle: "Detailed Engineering Survey, Design and DPR, Banke–Bardiya, Nepal"
+order: 5
+categories: [Highway Design, Field Survey, DPR, Nepal]
+description: "Detailed survey, geometric and pavement design, and project report for a 20 km national highway section in the Terai of western Nepal, for the Department of Roads."
+meta: "National Consultant · Nepal Department of Roads"
+image: "../assets/img/nepalgunj/thumb.jpg"
+image-alt: "Total station set up beside the highway during the alignment survey"
+---
+
+## The project
+
+A detailed engineering survey, road design and Detailed Project Report (DPR) for the **Nepalgunj–Mainapokhar section of the Nepalgunj–Gulariya road (NH59)**, about **20 km** across Banke and Bardiya districts. The work was done by National Consultant (Kathmandu) for the Department of Roads, Planning, Monitoring and Evaluation Unit.
+
+**My role:** I carried out the road design, the traffic analysis, and the preparation of the project report.
+
+![Location map: the alignment (red) runs from Dhamboji Chowk in Nepalgunj northwest to Rajapur.](../assets/img/nepalgunj/location-map.jpg){fig-alt="Map of the highway alignment between Nepalgunj and Rajapur"}
+
+## Field survey
+
+The survey established benchmarks and intersection points, then ran traverse, longitudinal and cross-section surveys along the existing road, with hydrological studies for cross-drainage and material-source investigations.
+
+::: {layout-ncol=3}
+![Urban section near Nepalgunj, where the design widens to a 17 m carriageway.](../assets/img/nepalgunj/urban-survey.jpg){fig-alt="Busy urban road with a total station in the foreground"}
+
+![Total station on the rural, forested section.](../assets/img/nepalgunj/total-station.jpg){fig-alt="Total station on a tripod beside a two-lane road through forest"}
+
+![An existing bridge crossing along the alignment.](../assets/img/nepalgunj/bridge.jpg){fig-alt="Narrow bridge on the highway with a roadside sign"}
+:::
+
+## Design at a glance
+
+| | |
+|---|---|
+| Classification | Class II national highway, design speed 100 km/h |
+| Right of way | 30 m |
+| Carriageway | 17 m on urban sections, 7 m with 1.5 m shoulders on the rural section |
+| Design traffic | 13,728 PCU over 20 years, 4 msa |
+| Pavement | 50 mm asphalt concrete, 50 mm DBM, granular base and sub-base |
+| Drainage | 29 pipe culverts, 17 box culverts, precast U-drains |
+| Earthwork | about 262,000 m³ of embankment fill |
+
+## Deliverables
+
+DPR main report, cost estimate with rate analysis and bill of quantities, design drawings, drainage cards and DCP soil test results.

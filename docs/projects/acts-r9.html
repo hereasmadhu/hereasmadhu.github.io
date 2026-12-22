@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Active USDOT/UDOT research coupling 199 Hz IMU/GPS ranking with calibrated sequential vision verification under detector budgets.">
+<meta name="description" content="Deciding where a costly vision model should look: an inertial ranking sets each location’s prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.">
 
 <title>Risk-Aware Sidewalk Inspection (USDOT ACTS R9) – Madhu Mausam Thapa</title>
 <style>
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-8b4baf804e461d9b72633f0de59a0cac.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-06e4ddb9a6ac4c6ddf17f4027e7ecefa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3b908055d877a8da6b8643ef8024c6ba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,46 +71,17 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Risk-Aware Sidewalk Inspection (USDOT ACTS R9) – Madhu Mausam Thapa">
-<meta property="og:description" content="Active USDOT/UDOT research coupling 199 Hz IMU/GPS ranking with calibrated sequential vision verification under detector budgets.">
-<meta property="og:image" content="https://hereasmadhu.github.io/assets/diagrams/acts-r9-pipeline.svg">
+<meta property="og:description" content="Deciding where a costly vision model should look: an inertial ranking sets each location’s prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.">
+<meta property="og:image" content="https://hereasmadhu.github.io/assets/img/acts-r9/thumb.jpg">
 <meta property="og:site_name" content="Madhu Mausam Thapa">
-<meta property="og:image:alt" content="Two-stage sidewalk inspection pipeline: inertial prior then calibrated Bayesian visual verification">
+<meta property="og:image:alt" content="Diagram of the budgeted sidewalk inspection framework">
 <meta name="twitter:title" content="Risk-Aware Sidewalk Inspection (USDOT ACTS R9) – Madhu Mausam Thapa">
-<meta name="twitter:description" content="Active USDOT/UDOT research coupling 199 Hz IMU/GPS ranking with calibrated sequential vision verification under detector budgets.">
-<meta name="twitter:image" content="https://hereasmadhu.github.io/assets/diagrams/acts-r9-pipeline.svg">
-<meta name="twitter:image:alt" content="Two-stage sidewalk inspection pipeline: inertial prior then calibrated Bayesian visual verification">
+<meta name="twitter:description" content="Deciding where a costly vision model should look: an inertial ranking sets each location’s prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.">
+<meta name="twitter:image" content="https://hereasmadhu.github.io/assets/img/acts-r9/thumb.jpg">
+<meta name="twitter:image:alt" content="Diagram of the budgeted sidewalk inspection framework">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -200,9 +171,10 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
-  <li><a href="#two-stage-inspection-pipeline" id="toc-two-stage-inspection-pipeline" class="nav-link" data-scroll-target="#two-stage-inspection-pipeline">Two-Stage Inspection Pipeline</a></li>
-  <li><a href="#key-technical-contributions" id="toc-key-technical-contributions" class="nav-link" data-scroll-target="#key-technical-contributions">Key Technical Contributions</a></li>
+  <li><a href="#the-problem" id="toc-the-problem" class="nav-link active" data-scroll-target="#the-problem">The problem</a></li>
+  <li><a href="#the-approach" id="toc-the-approach" class="nav-link" data-scroll-target="#the-approach">The approach</a></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
+  <li><a href="#takeaway" id="toc-takeaway" class="nav-link" data-scroll-target="#takeaway">Takeaway</a></li>
   </ul>
 </nav>
     </div>
@@ -212,18 +184,18 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Risk-Aware Sidewalk Inspection (USDOT ACTS R9)</h1>
-<p class="subtitle lead">Inertial Priors &amp; Calibrated Bayesian Sequential Verification</p>
+<p class="subtitle lead">Budgeted Sequential Visual Verification for Bicycle-Based Sidewalk Inspection</p>
   <div class="quarto-categories">
     <div class="quarto-category">USDOT ACTS R9</div>
-    <div class="quarto-category">Active Asset Management</div>
-    <div class="quarto-category">Bayesian DP</div>
+    <div class="quarto-category">Bayesian Decision-Making</div>
+    <div class="quarto-category">Dynamic Programming</div>
     <div class="quarto-category">Computer Vision</div>
   </div>
   </div>
 
 <div>
   <div class="description">
-    Active USDOT/UDOT research coupling 199 Hz IMU/GPS ranking with calibrated sequential vision verification under detector budgets.
+    Deciding where a costly vision model should look: an inertial ranking sets each location’s prior, and a budgeted Bayesian policy decides how many video frames to check before referring it for inspection.
   </div>
 </div>
 
@@ -240,34 +212,41 @@ window.Quarto = {
 </header>
 
 
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Project Status: In Progress (USDOT ACTS Project R9 · Partner: UDOT)
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><em>Advancing Sidewalk Connectivity Through AI</em> — Manuscript in preparation. Methods and deployment parameters are actively evolving as field validation expands.</p>
+<div class="callout-body-container">
+<p><strong>Status:</strong> manuscript in preparation (USDOT ACTS Project R9, <em>Advancing Sidewalk Connectivity Through AI</em>, with UDOT). With S. Luitel, A. Rashidi, Y. Sun and N. Marković.</p>
 </div>
 </div>
-<section id="overview" class="level2">
-<h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>Processing every frame of a 30 Hz action-camera sidewalk survey (~108,000 frames per hour) is computationally wasteful, while raw object-detector confidences on oblique views are often miscalibrated and spatially correlated. Under <strong>USDOT ACTS Project R9</strong> in partnership with the <strong>Utah Department of Transportation (UDOT)</strong>, this project formulates sidewalk condition screening as a <strong>budgeted risk-aware sequential inspection problem</strong>.</p>
+</div>
+<section id="the-problem" class="level2">
+<h2 class="anchored" data-anchor-id="the-problem">The problem</h2>
+<p>An instrumented bicycle can survey sidewalks that inspection vans can’t reach, but running an object detector on every video frame is expensive, and detector scores don’t always mean the same thing from one survey to the next. The question is where to spend a limited detector budget, and when the evidence is good enough to send a crew.</p>
 </section>
-<section id="two-stage-inspection-pipeline" class="level2">
-<h2 class="anchored" data-anchor-id="two-stage-inspection-pipeline">Two-Stage Inspection Pipeline</h2>
-<p><img src="../assets/diagrams/acts-r9-pipeline.svg" class="svg-pipeline img-fluid" alt="Two-stage sidewalk inspection pipeline: inertial prior then calibrated Bayesian visual verification"></p>
+<section id="the-approach" class="level2">
+<h2 class="anchored" data-anchor-id="the-approach">The approach</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/img/acts-r9/framework.jpg" class="img-fluid figure-img" alt="Diagram: survey ride, inertial screening, budgeted sequential visual verification, referral decision"></p>
+<figcaption>The framework. A ride records video, gyroscope and GPS on one clock. Wheel-impact peaks rank candidate locations and set each one’s prior probability of a defect with zero detector calls. A dynamic program then decides, location by location, whether to query another frame (2 to 10 m ahead) or stop and refer or dismiss. An optional label-free calibration step shares the same budget.</figcaption>
+</figure>
+</div>
+<p>The survey bike carries a forward GoPro HERO13 recording 4K video with 199 Hz motion data and 10 Hz GPS. Visual evidence comes from a YOLOv8m detector with four maintenance classes (crack, structural displacement, surface damage, obstruction), trained on RDD2022 plus local DataBike images.</p>
 </section>
-<section id="key-technical-contributions" class="level2">
-<h2 class="anchored" data-anchor-id="key-technical-contributions">Key Technical Contributions</h2>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
 <ul>
-<li><strong>Gain-Invariant Inertial Screening:</strong> Converts 199 Hz gyroscope/accelerometer transients and 10 Hz GPS into within-recording exceedance ranks per kilometer, yielding a prior probability <span class="math inline">\(\pi(r)\)</span> invariant to sensor gain.</li>
-<li><strong>Calibrated Correlated Visual Evidence:</strong> Maps detector boxes inside location-registered ROIs across <span class="math inline">\(d \in \{2, 3, 4, 5, 7, 10\}\text{ m}\)</span> into discrete evidence symbols under a latent visibility regime (<span class="math inline">\(J=3\)</span>), with cross-validated likelihood shrinkage raising posterior calibration slope from <strong>0.50 to 0.90</strong>.</li>
-<li><strong>Detector-Level Benchmarking:</strong> Evaluated <strong>YOLOv8m</strong>, <strong>RF-DETR-M</strong> (transformer detector), and <strong>DINOv2 ViT-B/14</strong> under equal expected detector budgets, demonstrating that higher detection mAP does not automatically translate into lower decision loss without calibration.</li>
+<li>On <strong>55.4 km</strong> of training corridors (4,413 gyroscope candidates, 291 labeled locations), about <strong>one detector call per location</strong>, 83% fewer than checking all six frames, cut decision loss by <strong>13 to 19%</strong> compared with inertial screening alone.</li>
+<li>On a separate test corridor, ranking accuracy held up (AUC 0.70 without and 0.74 with all frames), yet visual evidence made referrals <strong>worse</strong>. Most false referrals were benign control joints that the detector read as displacement.</li>
+<li>A class-aware calibration that needs <strong>no labels</strong> and spends just 50 detector calls from the same budget improved probability estimates and cut the largest planned-workload error from <strong>21% to 6%</strong>.</li>
 </ul>
+</section>
+<section id="takeaway" class="level2">
+<h2 class="anchored" data-anchor-id="takeaway">Takeaway</h2>
+<p>High detection accuracy is not the same as good inspection decisions. When a detector’s outputs shift meaning between surveys, an agency needs to judge it by the referrals and workload it produces, and to recalibrate it on each new survey.</p>
 
 
 </section>

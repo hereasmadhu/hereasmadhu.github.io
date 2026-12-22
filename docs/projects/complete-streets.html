@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Scored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds.">
+<meta name="description" content="A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.">
 
-<title>AI-Driven Walkability &amp; Transit Accessibility – Madhu Mausam Thapa</title>
+<title>AI-Derived Walkability &amp; Transit Accessibility – Madhu Mausam Thapa</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-8b4baf804e461d9b72633f0de59a0cac.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-06e4ddb9a6ac4c6ddf17f4027e7ecefa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3b908055d877a8da6b8643ef8024c6ba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,46 +71,17 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="../styles.css">
-<meta property="og:title" content="AI-Driven Walkability &amp; Transit Accessibility – Madhu Mausam Thapa">
-<meta property="og:description" content="Scored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds.">
-<meta property="og:image" content="https://hereasmadhu.github.io/assets/diagrams/complete-streets-pipeline.svg">
+<meta property="og:title" content="AI-Derived Walkability &amp; Transit Accessibility – Madhu Mausam Thapa">
+<meta property="og:description" content="A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.">
+<meta property="og:image" content="https://hereasmadhu.github.io/assets/img/complete-streets/thumb.jpg">
 <meta property="og:site_name" content="Madhu Mausam Thapa">
-<meta property="og:image:alt" content="Walkability pipeline: street-view corpus, ordinal EfficientNet, Bayesian GMRF smoothing, planning layers">
-<meta name="twitter:title" content="AI-Driven Walkability &amp; Transit Accessibility – Madhu Mausam Thapa">
-<meta name="twitter:description" content="Scored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds.">
-<meta name="twitter:image" content="https://hereasmadhu.github.io/assets/diagrams/complete-streets-pipeline.svg">
-<meta name="twitter:image:alt" content="Walkability pipeline: street-view corpus, ordinal EfficientNet, Bayesian GMRF smoothing, planning layers">
+<meta property="og:image:alt" content="Map of Salt Lake County streets colored by pedestrian-environment quality">
+<meta name="twitter:title" content="AI-Derived Walkability &amp; Transit Accessibility – Madhu Mausam Thapa">
+<meta name="twitter:description" content="A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.">
+<meta name="twitter:image" content="https://hereasmadhu.github.io/assets/img/complete-streets/thumb.jpg">
+<meta name="twitter:image:alt" content="Map of Salt Lake County streets colored by pedestrian-environment quality">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -200,9 +171,10 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
-  <li><a href="#ordinal-bayesian-spatial-pipeline" id="toc-ordinal-bayesian-spatial-pipeline" class="nav-link" data-scroll-target="#ordinal-bayesian-spatial-pipeline">Ordinal &amp; Bayesian Spatial Pipeline</a></li>
-  <li><a href="#key-findings" id="toc-key-findings" class="nav-link" data-scroll-target="#key-findings">Key Findings</a></li>
+  <li><a href="#the-problem" id="toc-the-problem" class="nav-link active" data-scroll-target="#the-problem">The problem</a></li>
+  <li><a href="#the-approach" id="toc-the-approach" class="nav-link" data-scroll-target="#the-approach">The approach</a></li>
+  <li><a href="#what-the-classes-look-like" id="toc-what-the-classes-look-like" class="nav-link" data-scroll-target="#what-the-classes-look-like">What the classes look like</a></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
   </ul>
 </nav>
     </div>
@@ -211,8 +183,8 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">AI-Driven Walkability &amp; Transit Accessibility</h1>
-<p class="subtitle lead">Ordinal Deep Learning &amp; Bayesian Spatial Smoothing (TR Part A Under Review)</p>
+<h1 class="title">AI-Derived Walkability &amp; Transit Accessibility</h1>
+<p class="subtitle lead">Ordinal Deep Learning &amp; Bayesian Spatial Smoothing (TR Part A, under review)</p>
   <div class="quarto-categories">
     <div class="quarto-category">Deep Learning</div>
     <div class="quarto-category">Bayesian Smoothing</div>
@@ -223,7 +195,7 @@ window.Quarto = {
 
 <div>
   <div class="description">
-    Scored 169,408 street-view images across 255 Salt Lake County routes (0.938 QWK) to quantify pedestrian-environment impacts on transit walksheds.
+    A pedestrian-environment quality layer for Salt Lake County, scored from 169,408 street-view images and smoothed spatially, for accessibility and transit planning.
   </div>
 </div>
 
@@ -240,33 +212,53 @@ window.Quarto = {
 </header>
 
 
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Publication Status: Under Review (<em>Transportation Research Part A</em>)
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><em>Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning</em> — Developed with <strong>Wall Consultant Group</strong> and supported by a <strong>USDOT SBIR</strong> grant.</p>
+<div class="callout-body-container">
+<p><strong>Paper (under review):</strong> <em>Beyond Distance and Connectivity: An AI-Derived Pedestrian-Environment Quality Layer for Accessibility and Transit Planning</em>, Transportation Research Part A.</p>
 </div>
 </div>
-<section id="overview" class="level2">
-<h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>Conventional walkability and transit-accessibility metrics measure network distance while ignoring the visual quality of the walking environment. This project builds a <strong>corridor-level pedestrian-environment quality layer</strong> across <strong>169,408 street-view images</strong> spanning <strong>255 routes</strong> in Salt Lake County, translating frame-level imagery into spatially coherent quality profiles (<em>Poor, Average, Good, Excellent</em>).</p>
+</div>
+<section id="the-problem" class="level2">
+<h2 class="anchored" data-anchor-id="the-problem">The problem</h2>
+<p>Accessibility measures usually count distance and connectivity. But a short walk along an exposed arterial is not the same as the same distance on a shaded, pedestrian-scaled street. This project adds what a pedestrian actually sees as a planning layer.</p>
 </section>
-<section id="ordinal-bayesian-spatial-pipeline" class="level2">
-<h2 class="anchored" data-anchor-id="ordinal-bayesian-spatial-pipeline">Ordinal &amp; Bayesian Spatial Pipeline</h2>
-<p><img src="../assets/diagrams/complete-streets-pipeline.svg" class="svg-pipeline img-fluid" alt="Walkability pipeline: street-view corpus, ordinal EfficientNet, Bayesian GMRF smoothing, planning layers"></p>
+<section id="the-approach" class="level2">
+<h2 class="anchored" data-anchor-id="the-approach">The approach</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/img/complete-streets/overview.jpg" class="img-fluid figure-img" alt="Six-step diagram from street view input to citywide walkability map"></p>
+<figcaption>From street-view panoramas to a citywide map: expert ordinal labels, an EfficientNet-B0 ordinal model, Bayesian (GMRF) spatial smoothing, and four walkability classes.</figcaption>
+</figure>
+</div>
+<p>The score is built from six visible design elements: tree canopy, sky openness, motorization, building frontage, pedestrian space and land-use diversity. The model is evaluated with corridor-stratified splits so that near-duplicate frames from one street never leak between training and test.</p>
 </section>
-<section id="key-findings" class="level2">
-<h2 class="anchored" data-anchor-id="key-findings">Key Findings</h2>
+<section id="what-the-classes-look-like" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-classes-look-like">What the classes look like</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/img/complete-streets/examples.jpg" class="img-fluid figure-img" alt="Grid of street view frames grouped as Poor, Average, Good and Excellent"></p>
+<figcaption>Example frames for each predicted class, from Poor (top) to Excellent (bottom).</figcaption>
+</figure>
+</div>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/img/complete-streets/county-map.jpg" class="img-fluid figure-img" alt="Map of Salt Lake County streets colored by quality class"></p>
+<figcaption>Pedestrian-environment quality across Salt Lake County municipalities.</figcaption>
+</figure>
+</div>
 <ul>
-<li><strong>Leakage-Free Ordinal Accuracy:</strong> Under strict corridor-stratified evaluation, EfficientNet-B0 (4.01M parameters, 28.4 ms/frame) achieved <strong>86.58% accuracy</strong>, <strong>0.9382 QWK</strong> (95% CI [0.920, 0.954]), and <strong>MAE 0.139</strong>, with 96.7% of errors confined to adjacent tiers.</li>
-<li><strong>Spatial Regularization:</strong> First-order Gaussian Markov Random Field (GMRF) smoothing via NUTS reduced erratic corridor flip artifacts from 7.45 to 1.36 per corridor (<strong>81.7% reduction</strong>).</li>
-<li><strong>Planning &amp; Transit Impact:</strong> Captures streetscape disparities missed by block-group indices (Spearman <span class="math inline">\(\rho = 0.292\)</span> vs.&nbsp;EPA NWI) and reduces modeled 15-minute transit walksheds by <strong>34.1% on average</strong> (17.1–51.9%) across 57 qualifying stops.</li>
+<li>On held-out corridors the model reached <strong>86.58% accuracy</strong> and <strong>QWK 0.938</strong>, with 96.7% of errors in an adjacent class. It processed all <strong>169,408</strong> frames on <strong>255 routes</strong> in 1.34 hours on a laptop GPU.</li>
+<li>Bayesian smoothing cut corridor-level flip artifacts from 7.45 to 1.36 per corridor (<strong>81.7% fewer</strong>).</li>
+<li>The map shows sharp differences: in Salt Lake City 47.0% of frames rate Good and 6.6% Excellent, while West Valley City has under 1% Excellent and about a quarter Poor.</li>
+<li>Agreement with the EPA National Walkability Index is only modest (Spearman ρ = 0.292), which is the point: the layer captures what block-group indices miss.</li>
+<li>In a proof-of-concept screening of 57 transit stops, quality-adjusted 15-minute walksheds shrank by about <strong>34%</strong> on average (17 to 52% by stop).</li>
 </ul>
 
 

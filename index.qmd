@@ -1,77 +1,57 @@
 ---
 title: "Madhu Mausam Thapa"
-subtitle: "PhD Candidate · Transportation Engineering, Mobility AI & Computer Vision"
+pagetitle: "Madhu Mausam Thapa · Transportation Engineering & Mobility AI"
+page-layout: article
+title-block-banner: false
 format:
   html:
     toc: false
-about:
-  template: trestles
-  image: assets/profile.jpg
-  image-shape: round
-  image-width: 15em
-  links:
-    - icon: file-earmark-pdf
-      text: Resume
-      href: assets/Madhu-Resume.pdf
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com/in/hereasmadhu
-    - icon: github
-      text: GitHub
-      href: https://github.com/hereasmadhu
-    - icon: envelope
-      text: Email
-      href: mailto:hereasmadhu@gmail.com
 listing:
   - id: featured-projects
     contents: "projects/*.qmd"
-    type: grid
-    grid-columns: 2
+    template: _templates/projects.ejs
     sort: "order"
-    fields: [title, subtitle, categories, description]
   - id: news
     contents: data/news.yml
     template: _templates/news.ejs
     sort: "order"
-    max-items: 5
+    max-items: 4
 ---
 
-## Bridging Civil Engineering & AI
+```{=html}
+<style>#title-block-header { display: none; }</style>
+```
 
-I am a **PhD Candidate in Transportation and Highway Engineering** at the **University of Utah** (3.97 GPA, expected Dec. 2028). My research modernizes public infrastructure management by integrating **Computer Vision, Multimodal Sensor Fusion, Bayesian Modeling, and Geometric Design**, with funded work for **UDOT** and **USDOT (ACTS)**.
+::: {.hero}
+::: {.hero-text}
+[Ph.D. Candidate · University of Utah]{.eyebrow}
 
-::: {.hero-cta}
-**Seeking a Summer 2027 internship** in Transportation Data Science, Mobility AI, Applied Computer Vision, or ITS. Open to U.S. relocation or hybrid/remote (F-1 CPT eligible).
+# Madhu Mausam Thapa
 
-[Download Resume (PDF)](assets/Madhu-Resume.pdf){.btn .btn-primary .btn-sm role="button"} [Publications](publications.qmd){.btn .btn-outline-primary .btn-sm role="button"} [Email Me](mailto:hereasmadhu@gmail.com){.btn .btn-outline-primary .btn-sm role="button"}
+[I build computer vision and data tools that help transportation agencies see the condition of their infrastructure.]{.tagline}
+
+[My research combines field sensing, deep learning and Bayesian decision-making for UDOT and USDOT projects on trails, sidewalks and streets. Before my Ph.D., I spent four years designing highways in Nepal.]{.bio}
+
+::: {.status}
+**Seeking a Summer 2027 internship** in transportation data science, mobility AI, applied computer vision or ITS. Open to relocation anywhere in the U.S. (F-1 CPT eligible).
+:::
+
+::: {.hero-links}
+[<i class="bi bi-file-earmark-pdf"></i> Resume](assets/Madhu-Resume.pdf) [<i class="bi bi-envelope"></i> Email](mailto:hereasmadhu@gmail.com) [<i class="bi bi-linkedin"></i> LinkedIn](https://linkedin.com/in/hereasmadhu) [<i class="bi bi-github"></i> GitHub](https://github.com/hereasmadhu)
+:::
+:::
+
+::: {.hero-photo}
+![](assets/profile-portrait.jpg){fig-alt="Portrait of Madhu Mausam Thapa"}
+:::
+:::
+
+## Selected work
+
+::: {#featured-projects}
 :::
 
 ## News
 
 ::: {#news}
-:::
-
-## Featured Projects
-
-::: {#featured-projects}
-:::
-
-## What I Bring
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-6}
-::: {.feature-card}
-### Highway & Civil Engineering
-3+ years leading geometric and pavement design, including **124 km of four-lane highway alignments**, feasibility studies, and traffic surveys.
-:::
-:::
-
-::: {.g-col-12 .g-col-md-6}
-::: {.feature-card}
-### Mobility AI & Computer Vision
-Building **PyTorch, YOLOv8, Mask2Former, RF-DETR, and Bayesian spatial pipelines** for DOT-scale sidewalk, trail, and streetscape auditing.
-:::
-:::
-
 :::

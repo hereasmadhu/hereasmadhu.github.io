@@ -3,26 +3,68 @@ title: "UDOT Data Bike: Trail Accessibility"
 subtitle: "Low-Cost Multimodal Sensing & YOLOv8 Defect Mapping (Report UT-26.02)"
 order: 2
 categories: [UDOT, Computer Vision, YOLOv8, Multimodal Sensors, Streamlit]
-description: "UDOT Report UT-26.02 and an ITS America 2027 paper: a ~$2,500 instrumented e-bike and YOLOv8 pipeline screening 34 miles of Utah trails."
+description: "A ~$2,500 camera-equipped e-bike and a YOLOv8 pipeline that screened 34 miles of Utah shared-use trails for defects and mapped them for UDOT maintenance review."
+meta: "UDOT Report UT-26.02 · ITS America 2027"
+image: "../assets/img/data-bike/thumb.jpg"
+image-alt: "The instrumented Data Bike with front and rear cameras"
 ---
 
-::: {.callout-note}
-## UDOT Technical Report, ITS America 2027 Paper & Live Demo
-* **Report:** *Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data for an Inclusive Active Transportation Network* ([UDOT Tech. Rep. UT-26.02 on ROSA P](https://rosap.ntl.bts.gov/view/dot/89921))
-* **Conference Paper (Accepted):** *Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment*, **ITS America Conference & Expo 2027**, Salt Lake City (Apr. 12–15, 2027). With Transpo Group co-authors M. Jensen and B. Azin.
-* **Code & Live App:** [GitHub Repository](https://github.com/hereasmadhu/data_bike) · [Interactive Streamlit Dashboard](https://databike-dashboard-demo.streamlit.app/)
+::: {.callout-note appearance="minimal"}
+**Report:** [UDOT Technical Report UT-26.02](https://rosap.ntl.bts.gov/view/dot/89921), *Enhancing Accessibility for Individuals with Limited Mobility: Leveraging AI and Cycling Data*  
+**Paper (accepted):** *Computer Vision-Enabled Shared-Use Trail Condition Screening: A Utah Field Deployment*, ITS America Conference & Expo 2027, Salt Lake City. With Transpo Group co-authors M. Jensen and B. Azin.  
+**Code & demo:** [GitHub](https://github.com/hereasmadhu/data_bike) · [Streamlit dashboard](https://databike-dashboard-demo.streamlit.app/)
 :::
 
-## Overview
+## The problem
 
-Funded by the **Utah Department of Transportation (UDOT)**, this project built a scalable, ~\$2,500 "Data Bike" platform to replace subjective manual trail audits with automated, georeferenced condition screening across **34 miles** of diverse Utah trails (9 Line, 3600 S SUP, Jordan River Parkway, D&RGW Rail Trail, and Porter Rockwell Trail).
+Trail agencies need current, network-wide condition data, but manual inspections are slow and pavement survey vans can't drive on shared-use paths. Funded by the **Utah Department of Transportation (UDOT)**, we built a low-cost alternative: an e-bike that records the trail as it is ridden and flags likely defects automatically.
 
-## Sensor-to-Dashboard Pipeline
+## The platform
 
-![](../assets/diagrams/data-bike-pipeline.svg){.svg-pipeline fig-alt="Data Bike pipeline: capture, jerk trigger, YOLOv8 detection, GIS dashboard"}
+::: {layout="[[58,42]]"}
+![The Data Bike: an electric commuter bike with front- and rear-facing GoPro HERO13 cameras (insets). Each camera records 4K video, 200 Hz acceleration and 10 Hz GNSS in one synchronized file. Total cost about $2,500.](../assets/img/data-bike/data-bike-platform.jpg){fig-alt="Electric bicycle with two action cameras mounted front and rear"}
 
-## Key Outcomes & Metrics
+![Five paved trails surveyed along the Wasatch Front, 34 miles in total.](../assets/img/data-bike/trail-corridors-map.jpg){fig-alt="Map of the five surveyed trail corridors in the Salt Lake valley"}
+:::
 
-* **Dataset & Cross-Domain Transfer:** Curated **4,971 local trail annotations** across 10 defect/context classes (potholes, longitudinal/transverse/alligator cracks, misalignments, vegetation, poles, debris, tactile paving, rail crossings) and pretrained on the public **RDD2022** road-damage dataset (two-stage transfer learning: RDD2022 pretraining, then trail-specific fine-tuning with a frozen backbone).
-* **Model Performance:** Achieved **0.621 mAP@0.5** and **0.345 mAP@0.5:0.95** on the held-out test set, running at **30–40 FPS** (22–29 ms/frame) on a single RTX 4060 Laptop GPU.
-* **Actionable DOT Delivery:** Delivered a 3-year phased statewide deployment roadmap for UDOT UPLAN integration alongside a public Streamlit dashboard for pre/post-maintenance verification.
+## What the trails look like
+
+These are field photos from the UDOT report: the kinds of conditions the system is built to find.
+
+::: {layout-ncol=3}
+![A pothole and cracking on an older trail segment.](../assets/img/data-bike/report-pothole.jpg){fig-alt="Trail with a pothole and cracks"}
+
+![Surface cracking across the trail.](../assets/img/data-bike/report-crack.jpg){fig-alt="Cracked asphalt trail surface"}
+
+![Vegetation encroaching on the usable trail width.](../assets/img/data-bike/report-vegetation.jpg){fig-alt="Trail narrowed by overgrown vegetation"}
+:::
+
+## How it works
+
+Acceleration spikes (jerk above 2.5 m/s³) mark wheel impacts. For each impact, frames from just before it are pulled from the front camera and passed to a YOLOv8 detector, pretrained on the public RDD2022 road-damage dataset and fine-tuned on 4,971 labeled trail objects. Detections are matched to GNSS positions and exported for GIS review.
+
+![End-to-end workflow, from field data to the review dashboard.](../assets/img/data-bike/pipeline.jpg){fig-alt="Flowchart: field data, signal processing, visual analysis, geospatial output"}
+
+![Jerk computed from the bike's accelerometer over a ride. Spikes above the threshold mark wheel impacts, which decide which video frames get checked. (UDOT report UT-26.02)](../assets/img/data-bike/report-jerk.jpg){fig-alt="Time series of jerk with detected events marked" width="70%"}
+
+## What the model sees
+
+The detector distinguishes ten classes: five pavement defects, three obstructions, and two built features (tactile paving and rail crossings) that cause bumps but aren't defects.
+
+![Example detections for each of the ten classes on Utah trails.](../assets/img/data-bike/defect-classes.jpg){fig-alt="Grid of ten trail photos with detection boxes for cracks, potholes, misalignment, vegetation, poles, debris, tactile paving and rail crossings"}
+
+## Results
+
+On a held-out test set of impact-triggered frames, the model reached **0.621 mAP@0.5** (precision 0.605, recall 0.573) and ran at 30–40 images per second on a laptop GPU. Standardized features such as tactile paving (0.879) and rail crossings (0.798) were easiest; irregular defects and obstructions were harder.
+
+::: {layout="[[55,45]]"}
+![Streamlit dashboard: each mapped detection opens its source image, bounding box and metadata, so maintenance staff can verify before sending a crew.](../assets/img/data-bike/dashboard.jpg){fig-alt="Dark-themed dashboard showing a trail image with a highlighted defect and a small map"}
+
+![Precision–recall curves by class on the held-out test set.](../assets/img/data-bike/precision-recall.jpg){fig-alt="Precision-recall curves for ten classes"}
+:::
+
+## Takeaways for agencies
+
+- Vibration is a good **trigger** but not a classifier: defects, tactile paving and rail crossings all produce similar bumps, so the images are what tell them apart.
+- Recording video, motion and location in one camera file removed the need for external loggers and syncing.
+- Outputs are screening leads, not repair decisions. The dashboard keeps a person in the loop.
