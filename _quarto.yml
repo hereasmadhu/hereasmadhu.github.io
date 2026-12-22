@@ -7,6 +7,7 @@ website:
   title: "Madhu Mausam Thapa"
   description: "Transportation Engineering, Mobility AI & Computer Vision Portfolio"
   site-url: https://hereasmadhu.github.io
+  image: assets/social-preview.png
   open-graph: true
   twitter-card: true
   page-footer:
